@@ -163,7 +163,7 @@ export async function checkUsername(username, request = (...args) => globalThis.
   return [
     ...results,
     ...profileLinks.map(([source, link]) => ({ source, status: 'manual', url: link(encoded) })),
-    { source: 'Discord', status: 'manual', url: 'https://discord.com/channels/@me', detail: 'Use Friends → Add Friend with the exact username, or paste a numeric Discord User ID into Footprint.' },
+    { source: 'Discord', status: 'manual', url: 'https://discord.com/channels/@me', detail: 'Use Friends → Add Friend with the exact username, or paste a numeric Discord User ID into Ghostcheck.' },
   ];
 }
 

@@ -32,17 +32,6 @@ lookupTools.addEventListener('keydown', event => {
   toolsSummary.focus();
 });
 
-const headlineMotion = byId('headline-motion');
-const headline = headlineMotion.closest('.hero-copy');
-headline.dataset.headlineMotion = 'playing';
-headlineMotion.hidden = false;
-headlineMotion.addEventListener('click', () => {
-  const paused = headline.dataset.headlineMotion === 'paused';
-  headline.dataset.headlineMotion = paused ? 'playing' : 'paused';
-  headlineMotion.textContent = paused ? 'Pause' : 'Resume';
-  headlineMotion.setAttribute('aria-label', headlineMotion.textContent + ' headline animation');
-});
-
 const sparkLayer = byId('homepage-sparks');
 const sparkMotion = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
 let lastSpark = -Infinity;

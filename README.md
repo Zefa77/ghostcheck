@@ -2,16 +2,16 @@
 
 # Ghostcheck
 
-**Local-first, privacy-respecting OSINT tool for auditing your public digital footprint.**
+**Local-first, privacy-respecting OSINT workspace for auditing your public digital footprint.**
 
-Scan **550+ public sites**, email signals, and breach catalogs directly from your own computer — **zero accounts, zero tracking, zero databases.**
+Scan **550+ public sites**, emails, profile links, Discord IDs, local mailbox exports, and breach catalogs directly from your own computer — **zero accounts, zero tracking, zero databases.**
 
 [![Live Preview](https://img.shields.io/badge/Live%20Preview-zefa77.github.io%2Fghostcheck-f5f0e6.svg)](https://zefa77.github.io/ghostcheck/)
-[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg)](#quickstart)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg)](#try-it-in-10-seconds)
 [![Tests](https://img.shields.io/badge/Tests-31%20Passing-22c55e.svg)](#development--tests)
 [![100% Local](https://img.shields.io/badge/Storage-Zero%20History%20%2F%20No%20DB-111827.svg)](#privacy--ethics)
 
-**[Live Interactive Preview](https://zefa77.github.io/ghostcheck/)** · [Quickstart](#quickstart) · [What It Checks](#what-it-checks) · [Privacy & Ethics](#privacy--ethics) · [Tests](#development--tests)
+**[Live Browser Preview](https://zefa77.github.io/ghostcheck/)** · [Quickstart](#try-it-in-10-seconds) · [What You Can Check](#what-you-can-check) · [Privacy & Ethics](#privacy--ethics) · [Development & Tests](#development--tests)
 
 </div>
 
@@ -19,13 +19,31 @@ Scan **550+ public sites**, email signals, and breach catalogs directly from you
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
-    <img src="assets/ghostcheck-hero.png" alt="Ghostcheck orbital landing UI for local username and email exposure checks" width="100%" />
+    <img src="assets/ghostcheck-hero.png" alt="Ghostcheck orbital landing UI for local username, email, profile URL, and Discord ID checks" width="100%" />
   </a>
 </p>
 
+## Try It in 10 Seconds
+
+| Mode | Best For | How to Start |
+| :--- | :--- | :--- |
+| **[Live Browser Preview](https://zefa77.github.io/ghostcheck/)** | Exploring the UI instantly with simulated results (zero install) | Open [zefa77.github.io/ghostcheck](https://zefa77.github.io/ghostcheck/) |
+| **Local App (`127.0.0.1:4177`)** | Real live scans across 550+ sites, real email/DNS/GitHub checks, and offline `.mbox` scanning | Run the 3 commands below (requires **Node.js 22+**) |
+
+```bash
+git clone https://github.com/Zefa77/ghostcheck.git
+cd ghostcheck
+node source/server.mjs
+```
+
+Then open **http://127.0.0.1:4177** in your browser.  
+*(Windows users can also double-click `source/Start-Ghostcheck.cmd`.)*
+
+---
+
 ## Why Ghostcheck?
 
-Many public "people search" and OSINT websites quietly log what you search, harvest personal data, or push sketchy paywalls. **Ghostcheck** runs directly on `127.0.0.1` on your own machine so you can audit what is publicly visible for a username or email — with real-time streaming site checks, direct source links, and zero third-party tracking.
+Many "people search" and OSINT websites quietly log every query you run, harvest personal data, or lock basic results behind sketchy paywalls. **Ghostcheck** runs locally on `127.0.0.1` so you can audit what is publicly visible for a handle or email — with real-time streaming site checks, direct links to public sources, and zero third-party tracking.
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
@@ -35,46 +53,49 @@ Many public "people search" and OSINT websites quietly log what you search, harv
 
 ---
 
-## What It Checks
+## What You Can Check
 
-- **Streaming 550+ Site Username Scan:** Streams live checks across Social & Messaging, Creator & Media, Developer & Tech, Gaming, Commerce, and Long-Tail platforms — lighting up the site-check dot matrix as confirmed profile cards arrive with avatars, stats, account age, and expandable source evidence.
-- **Email & Public Footprint Audit:** Checks public GitHub profiles and commits, Gravatar links, Launchpad profiles, verified OpenPGP keys (`keys.openpgp.org`), domain mail routing (MX), and signup availability signals — no paid API keys required.
-- **Local Mailbox Scanner (`/inbox`):** Parse your own Google Takeout `.mbox` export right in the browser (never uploaded) to find old signups and verification emails.
-- **Public Breach Context:** Queries free public website breach catalogs by domain, links to Have I Been Pwned for personal checks, and optionally supports a local `HIBP_API_KEY`.
-- **Offline Sample Report & Exports:** Includes a built-in fictional sample report (works offline) plus **Export JSON** and **Print / Save PDF**.
+Drop any of these straight into the search bar (or switch tools on the right):
+
+| Input / Tool | What Ghostcheck Does |
+| :--- | :--- |
+| **Username** | Streams live checks across **550+ sites** (Social & Messaging, Creator & Media, Developer & Tech, Gaming, Commerce, and Long-Tail) with a live dot-matrix tracker, confirmed profile cards (avatars, stats, account age), and expandable source evidence. |
+| **Email** | Checks public GitHub profiles & commits, Gravatar links, Launchpad profiles, verified OpenPGP keys (`keys.openpgp.org`), domain mail routing (MX), and signup availability signals (Spotify & X) — no paid API keys required. |
+| **Profile Links & Discord IDs** | Paste a supported profile URL (GitHub, TikTok, Instagram) or a numeric **Discord User ID** to pull public profile metadata and follow linked evidence. |
+| **Mailbox (`/inbox`)** | Parse your own Google Takeout `.mbox` export directly inside your browser (never uploaded; network requests blocked on `/inbox`) to surface old signups and verification emails. |
+| **Website Breaches** | Query free public breach catalogs by domain, link out to Have I Been Pwned for personal checks, or optionally enable inline HIBP breach lookups. |
+| **Sample Report & Exports** | Explore a built-in fictional sample report completely offline, or save any live report via **Export JSON** and **Print / Save PDF**. |
+
+---
+
+## Optional Environment Variables
+
+Ghostcheck works out of the box with zero API keys. If you want extra detail during local runs, you can optionally set these in your terminal before starting `node source/server.mjs`:
+
+| Variable | Optional Purpose |
+| :--- | :--- |
+| `HIBP_API_KEY` | Enables inline Have I Been Pwned email breach results (only sent when you check the consent box). |
+| `FOOTPRINT_GITHUB_TOKEN` | Free GitHub token with public read access to avoid signed-out rate limits when following GitHub profile evidence. |
 
 ---
 
 ## Privacy & Ethics
 
-- **Local-only server:** Listens on `127.0.0.1:4177` only. No search history, no database, and no analytics.
-- **Evidence-first, never assumes ownership:** Every match links straight back to its public source — a matching handle is a lead, not proof that two accounts belong to the same person.
-- **Intended for legitimate self-audits and security research** using publicly accessible endpoints only.
-
----
-
-## Quickstart
-
-Try the **[Live Interactive Preview](https://zefa77.github.io/ghostcheck/)** right in your browser, or run the full local OSINT engine with **Node.js 22+**:
-
-```bash
-git clone https://github.com/Zefa77/ghostcheck.git
-cd ghostcheck
-node source/server.mjs
-```
-
-Then open **http://127.0.0.1:4177** in your browser.  
-*(Windows users can also double-click `source/Start-Footprint.cmd`.)*
+- **Local-only server:** Listens on `127.0.0.1:4177` only. No search history, no database, no accounts, and no analytics.
+- **Evidence-first, never assumes ownership:** Every result links straight back to its public source — a matching username is a lead, not proof that two accounts belong to the same person.
+- **Built for legitimate self-audits and security research** using publicly accessible endpoints only.
 
 ---
 
 ## Development & Tests
 
+The local app runs on Node.js 22+ alone with zero runtime dependencies.
+
 ```bash
-# Run all 31 automated tests (Node built-in test runner, zero extra deps)
+# Run all 31 automated tests (Node built-in test runner)
 node --test source/lookup.test.mjs source/investigation.test.mjs
 
-# Install UI dev dependencies and rebuild the Three.js orbital background + bundle
+# Rebuild the Three.js orbital background + bundle after UI edits
 npm ci
 npm run typecheck
 npm run build
