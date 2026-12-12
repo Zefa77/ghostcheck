@@ -1,0 +1,4776 @@
+[
+  {
+    "name": "7cup",
+    "uri_check": "https://www.7cups.com/@{account}",
+    "e_code": 200,
+    "e_string": "Profile - 7 Cups",
+    "m_code": 404,
+    "m_string": "Oops! The content you're attempting to access could not be found.",
+    "cat": "social"
+  },
+  {
+    "name": "7dach",
+    "uri_check": "https://7dach.ru/profile/{account}",
+    "e_code": 200,
+    "e_string": "Информация / Профиль",
+    "m_code": 404,
+    "m_string": "<title>Ошибка / 7dach.ru",
+    "cat": "social"
+  },
+  {
+    "name": "alik",
+    "uri_check": "https://www.alik.cz/u/{account}",
+    "e_code": 200,
+    "e_string": "Vizitka – Alík.cz</title>",
+    "m_code": 404,
+    "m_string": "<title>Vizitka nenalezena",
+    "cat": "social"
+  },
+  {
+    "name": "Arch Linux GitLab",
+    "uri_check": "https://gitlab.archlinux.org/api/v4/users?username={account}",
+    "uri_pretty": "https://gitlab.archlinux.org/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 200,
+    "m_string": "[]",
+    "cat": "social"
+  },
+  {
+    "name": "BabyPips",
+    "uri_check": "https://forums.babypips.com/u/{account}.json",
+    "uri_pretty": "https://forums.babypips.com/u/{account}/summary",
+    "e_code": 200,
+    "e_string": "user_badges",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found",
+    "cat": "social"
+  },
+  {
+    "name": "Beacons",
+    "uri_check": "https://beacons.ai/{account}",
+    "e_code": 200,
+    "e_string": " - Link in Bio &amp; Creator Tools | Beacons</title>",
+    "m_code": 200,
+    "m_string": "The page you are looking for does not seem to exist anymore",
+    "cat": "social"
+  },
+  {
+    "name": "Bio Site",
+    "uri_check": "https://bio.site/{account}",
+    "e_code": 200,
+    "e_string": "— Bio Sites</title>",
+    "m_code": 404,
+    "m_string": "This Bio Site doesn’t exist — Bio Site</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Bluesky Domain as User",
+    "uri_check": "https://bsky.app/profile/{account}",
+    "e_code": 200,
+    "e_string": "on Bluesky</title>",
+    "m_code": 200,
+    "m_string": "<title>Bluesky</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Bluesky Username",
+    "uri_check": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={account}.bsky.social",
+    "uri_pretty": "https://bsky.app/profile/{account}.bsky.social",
+    "e_code": 200,
+    "e_string": "\"handle\":\"",
+    "m_code": 400,
+    "m_string": "\"message\":\"Profile not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Boosty",
+    "uri_check": "https://api.boosty.to/v1/blog/{account}",
+    "uri_pretty": "https://boosty.to/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"blog_not_found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Bunpro",
+    "uri_check": "https://community.bunpro.jp/u/{account}.json",
+    "e_code": 200,
+    "e_string": "username",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found.",
+    "cat": "social"
+  },
+  {
+    "name": "BuzzFeed",
+    "uri_check": "https://www.buzzfeed.com/{account}",
+    "e_code": 200,
+    "e_string": " on BuzzFeed</title><meta",
+    "m_code": 404,
+    "m_string": "We can't find the page you're looking for",
+    "cat": "social"
+  },
+  {
+    "name": "Cent",
+    "uri_check": "https://beta.cent.co/data/user/profile?userHandles={account}",
+    "uri_pretty": "https://beta.cent.co/{account}/",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 200,
+    "m_string": "\"results\":[]",
+    "cat": "social"
+  },
+  {
+    "name": "chatango.com",
+    "uri_check": "https://{account}.chatango.com",
+    "e_code": 200,
+    "e_string": "<title>Chatango!",
+    "m_code": 200,
+    "m_string": "<title>Unknown User!",
+    "cat": "social"
+  },
+  {
+    "name": "Choko.Link",
+    "uri_check": "https://choko.link/{account}",
+    "e_code": 200,
+    "e_string": "--title-font-family: Roboto;",
+    "m_code": 404,
+    "m_string": "The link might be incorrect or the profile has been deleted.",
+    "cat": "social"
+  },
+  {
+    "name": "Clubhouse",
+    "uri_check": "https://www.clubhouse.com/@{account}",
+    "e_code": 200,
+    "e_string": "\"user\":",
+    "m_code": 404,
+    "m_string": "404",
+    "cat": "social"
+  },
+  {
+    "name": "Coub",
+    "uri_check": "https://coub.com/api/v2/channels/{account}",
+    "uri_pretty": "https://coub.com/{account}/",
+    "e_code": 200,
+    "e_string": "\"user_id\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Unhandled exception\"",
+    "cat": "social"
+  },
+  {
+    "name": "Cracked",
+    "uri_check": "https://www.cracked.com/members/{account}",
+    "e_code": 200,
+    "e_string": "Member Since",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "social"
+  },
+  {
+    "name": "Digitalspy",
+    "uri_check": "https://forums.digitalspy.com/profile/discussions/{account}",
+    "e_code": 200,
+    "e_string": "About",
+    "m_code": 404,
+    "m_string": "User not found",
+    "cat": "social"
+  },
+  {
+    "name": "Discord (Invite)",
+    "uri_check": "https://discord.com/api/v9/invites/{account}?with_counts=true&with_expiration=true",
+    "uri_pretty": "https://discord.com/invite/{account}",
+    "e_code": 200,
+    "e_string": "\"channel\":",
+    "m_code": 404,
+    "m_string": "\"message\": \"Unknown Invite\"",
+    "cat": "social"
+  },
+  {
+    "name": "DOU",
+    "uri_check": "https://dou.ua/users/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"page-profile\"",
+    "m_code": 404,
+    "m_string": "class=\"page-error\"",
+    "cat": "social"
+  },
+  {
+    "name": "DRIVE2.RU",
+    "uri_check": "https://www.drive2.ru/users/{account}/",
+    "e_code": 200,
+    "e_string": "itemprop=\"name\"",
+    "m_code": 404,
+    "m_string": "<title>404 — Страница не найдена</title>",
+    "cat": "social"
+  },
+  {
+    "name": "easyen",
+    "uri_check": "https://easyen.ru/index/8-0-{account}",
+    "e_code": 200,
+    "e_string": "День рождения",
+    "m_code": 200,
+    "m_string": "Пользователь не найден",
+    "cat": "social"
+  },
+  {
+    "name": "Expressional.social (Mastodon Instance)",
+    "uri_check": "https://expressional.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://expressional.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Facebook",
+    "uri_check": "https://www.facebook.com/{account}/",
+    "e_code": 200,
+    "e_string": "__isProfile",
+    "m_code": 200,
+    "m_string": "<title>Facebook</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Federated.press (Mastodon Instance)",
+    "uri_check": "https://federated.press/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://federated.press/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "FL.ru",
+    "uri_check": "https://www.fl.ru/users/{account}/portfolio/",
+    "e_code": 200,
+    "e_string": "class=\"page-profile\"",
+    "m_code": 404,
+    "m_string": "content=\"404 Not Found\"",
+    "cat": "social"
+  },
+  {
+    "name": "flowcode",
+    "uri_check": "https://www.flow.page/{account}",
+    "e_code": 200,
+    "e_string": "\"page\":{",
+    "m_code": 404,
+    "m_string": "\"page\":null",
+    "cat": "social"
+  },
+  {
+    "name": "Fodors Forum",
+    "uri_check": "https://www.fodors.com/community/profile/{account}/forum-activity",
+    "e_code": 200,
+    "e_string": "User Profile | Fodor’s Travel</title>",
+    "m_code": 302,
+    "m_string": "Plan Your Trip Online</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Folkd",
+    "uri_check": "https://www.folkd.com/?app=core&module=system&controller=ajax&do=usernameExists&input={account}",
+    "uri_pretty": "https://www.folkd.com/search/?q={account}&quick=1&type=core_members",
+    "e_code": 200,
+    "e_string": "\"message\":\"That display name is in use by another member.\"",
+    "m_code": 200,
+    "m_string": "\"result\":\"ok\"",
+    "cat": "social"
+  },
+  {
+    "name": "Fosstodon.org (Mastodon Instance)",
+    "uri_check": "https://fosstodon.org/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://fosstodon.org/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "fotka",
+    "uri_check": "https://api.fotka.com/v2/user/dataStatic?login={account}",
+    "uri_pretty": "https://fotka.com/profil/{account}",
+    "e_code": 200,
+    "e_string": "\"profil\":",
+    "m_code": 200,
+    "m_string": "\"status\":\"ERROR\"",
+    "cat": "social"
+  },
+  {
+    "name": "Foursquare",
+    "uri_check": "https://foursquare.com/{account}",
+    "e_code": 200,
+    "e_string": "class=\"userProfile2Page\"",
+    "m_code": 308,
+    "m_string": "",
+    "cat": "social"
+  },
+  {
+    "name": "Freelance.ua",
+    "uri_check": "https://freelance.ua/user/{account}/",
+    "e_code": 200,
+    "e_string": "p-profile-avatar",
+    "m_code": 404,
+    "m_string": "Схоже, дана сторінка не знайдена",
+    "cat": "social"
+  },
+  {
+    "name": "Freelancehunt (Employer)",
+    "uri_check": "https://freelancehunt.com/en/employer/{account}.html",
+    "e_code": 200,
+    "e_string": "\"@id\":\"https://freelancehunt.com/en/employers\"",
+    "m_code": 404,
+    "m_string": "User not found.",
+    "cat": "social"
+  },
+  {
+    "name": "Freelancehunt (Freelancer)",
+    "uri_check": "https://freelancehunt.com/en/freelancer/{account}.html",
+    "e_code": 200,
+    "e_string": "\"@id\":\"https://freelancehunt.com/en/freelancers\"",
+    "m_code": 404,
+    "m_string": "User not found.",
+    "cat": "social"
+  },
+  {
+    "name": "Geocaching",
+    "uri_check": "https://www.geocaching.com/p/?u={account}",
+    "e_code": 200,
+    "e_string": "class=\"hax-profile\"",
+    "m_code": 404,
+    "m_string": "class=\"callout http-error\"",
+    "cat": "social"
+  },
+  {
+    "name": "Gettr",
+    "uri_check": "https://gettr.com/api/s/uinf/{account}",
+    "uri_pretty": "https://gettr.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"rc\":\"OK\"",
+    "m_code": 400,
+    "m_string": "\"rc\":\"ERR\"",
+    "cat": "social"
+  },
+  {
+    "name": "gloria.tv",
+    "uri_check": "https://gloria.tv/{account}",
+    "e_code": 200,
+    "e_string": "Last online",
+    "m_code": 404,
+    "m_string": "Page unavailable",
+    "cat": "social"
+  },
+  {
+    "name": "Graphics.social (Mastodon Instance)",
+    "uri_check": "https://graphics.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://graphics.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Gravatar",
+    "uri_check": "https://en.gravatar.com/{account}.json",
+    "uri_pretty": "https://en.gravatar.com/{account}",
+    "e_code": 200,
+    "e_string": "{\"entry\":",
+    "m_code": 404,
+    "m_string": "\"User not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Habr (User)",
+    "uri_check": "https://habr.com/ru/users/{account}/",
+    "e_code": 200,
+    "e_string": "tm-page tm-user",
+    "m_code": 404,
+    "m_string": "tm-error-message",
+    "cat": "social"
+  },
+  {
+    "name": "Hcommons.social (Mastodon Instance)",
+    "uri_check": "https://hcommons.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://hcommons.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Hometech.social (Mastodon Instance)",
+    "uri_check": "https://hometech.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://hometech.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "hoo.be",
+    "uri_check": "https://hoo.be/{account}",
+    "e_code": 200,
+    "e_string": "ProfilePage\",\"mainEntity",
+    "m_code": 404,
+    "m_string": "<title>hoo.be</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Hostux.social (Mastodon Instance)",
+    "uri_check": "https://hostux.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://hostux.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "HulkShare",
+    "uri_check": "https://www.hulkshare.com/{account}",
+    "e_code": 200,
+    "e_string": "id=\"profile_image\"",
+    "m_code": 200,
+    "m_string": "Invalid user.",
+    "cat": "social"
+  },
+  {
+    "name": "icq-chat",
+    "uri_check": "https://icq.icqchat.co/members/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"memberHeader-mainContent",
+    "m_code": 404,
+    "m_string": "<title>Oops! We ran into some problems.",
+    "cat": "social"
+  },
+  {
+    "name": "igromania",
+    "uri_check": "https://forum.igromania.ru/member.php?username={account}",
+    "e_code": 200,
+    "e_string": "Форум Игромании - Просмотр профиля:",
+    "m_code": 200,
+    "m_string": "Пользователь не зарегистрирован и не имеет профиля для просмотра.",
+    "cat": "social"
+  },
+  {
+    "name": "ILGM Growers Forum",
+    "uri_check": "https://ilgmforum.com/u/{account}/summary.json",
+    "uri_pretty": "https://ilgmforum.com/u/{account}/summary",
+    "e_code": 200,
+    "e_string": "user_summary\":{",
+    "m_code": 404,
+    "m_string": "errors\":[\"The requested URL",
+    "cat": "social"
+  },
+  {
+    "name": "InsaneJournal",
+    "uri_check": "https://{account}.insanejournal.com/profile",
+    "e_code": 200,
+    "e_string": "User:",
+    "m_code": 200,
+    "m_string": "The requested URL /profile was not found on this server",
+    "cat": "social"
+  },
+  {
+    "name": "Instagram (Imginn)",
+    "uri_check": "https://imginn.com/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"userinfo\"",
+    "m_code": 410,
+    "m_string": "class=\"page-error notfound\"",
+    "cat": "social"
+  },
+  {
+    "name": "Instagram_archives",
+    "uri_check": "https://archive.org/wayback/available?url=https://instagram.com/{account}/",
+    "e_code": 200,
+    "e_string": "\"archived_snapshots\": {\"closest\"",
+    "m_code": 200,
+    "m_string": "\"archived_snapshots\": {}}",
+    "cat": "social"
+  },
+  {
+    "name": "JapanDict",
+    "uri_check": "https://forum.japandict.com/u/{account}",
+    "e_code": 200,
+    "e_string": "class=\"UserPage\"",
+    "m_code": 404,
+    "m_string": "The page you requested could not be found.",
+    "cat": "social"
+  },
+  {
+    "name": "Kick",
+    "uri_check": "https://kick.com/api/v2/channels/{account}",
+    "uri_pretty": "https://kick.com/{account}",
+    "e_code": 200,
+    "e_string": "\"id\"",
+    "m_code": 404,
+    "m_string": "<title>Not Found</title>",
+    "cat": "social"
+  },
+  {
+    "name": "kik",
+    "uri_check": "https://kik.me/{account}",
+    "e_code": 200,
+    "e_string": "/thumb.jpg\"/>",
+    "m_code": 200,
+    "m_string": "<h1 class=\"display-name\"> </h1>",
+    "cat": "social"
+  },
+  {
+    "name": "KnowYourMeme",
+    "uri_check": "https://knowyourmeme.com/users/{account}",
+    "e_code": 200,
+    "e_string": "Contributions",
+    "m_code": 400,
+    "m_string": "404, File Not Found!",
+    "cat": "social"
+  },
+  {
+    "name": "Ko-Fi",
+    "uri_check": "https://ko-fi.com/{account}",
+    "e_code": 200,
+    "e_string": "id=\"profile-header\"",
+    "m_code": 302,
+    "m_string": "<title>Object moved</title>",
+    "cat": "social"
+  },
+  {
+    "name": "komi",
+    "uri_check": "https://api.komi.io/api/talent/usernames/{account}",
+    "uri_pretty": "https://{account}.komi.io",
+    "e_code": 200,
+    "e_string": "accountStatus\":\"active",
+    "m_code": 404,
+    "m_string": "The talent profile was not found",
+    "cat": "social"
+  },
+  {
+    "name": "Kwai",
+    "uri_check": "https://www.kwai.com/@{account}",
+    "e_code": 200,
+    "e_string": "name=\"title\"",
+    "m_code": 200,
+    "m_string": "<title>Kwai</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Lemon8",
+    "uri_check": "https://www.lemon8-app.com/{account}?region=us",
+    "e_code": 200,
+    "e_string": "id=\"user-description\"",
+    "m_code": 404,
+    "m_string": "class=\"not_found_text\"",
+    "cat": "social"
+  },
+  {
+    "name": "Libretooth.gr (Mastodon Instance)",
+    "uri_check": "https://libretooth.gr/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://libretooth.gr/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "LINE",
+    "uri_check": "https://line.me/R/ti/p/@{account}?from=page",
+    "e_code": 200,
+    "e_string": "Add LINE friend",
+    "m_code": 404,
+    "m_string": "404 Not Found",
+    "cat": "social"
+  },
+  {
+    "name": "Linktree",
+    "uri_check": "https://linktr.ee/{account}",
+    "e_code": 200,
+    "e_string": "\"uuid\":",
+    "m_code": 404,
+    "m_string": "\"statusCode\":404",
+    "cat": "social"
+  },
+  {
+    "name": "Lor.sh (Mastodon Instance)",
+    "uri_check": "https://lor.sh/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://lor.sh/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Mapstodon.space (Mastodon Instance)",
+    "uri_check": "https://mapstodon.space/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://mapstodon.space/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Maroc_nl",
+    "uri_check": "https://www.maroc.nl/forums/members/{account}.html",
+    "e_code": 200,
+    "e_string": "Bekijk Profiel:",
+    "m_code": 200,
+    "m_string": "Deze gebruiker is niet geregistreerd",
+    "cat": "social"
+  },
+  {
+    "name": "Marshmallow",
+    "uri_check": "https://marshmallow-qa.com/{account}",
+    "e_code": 200,
+    "e_string": "さんにメッセージをおくる",
+    "m_code": 404,
+    "m_string": "For compensation, here are cats for you.",
+    "cat": "social"
+  },
+  {
+    "name": "masto.ai",
+    "uri_check": "https://masto.ai/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://masto.ai/@{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Record not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Masto.nyc (Mastodon Instance)",
+    "uri_check": "https://masto.nyc/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://masto.nyc/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon API",
+    "uri_check": "https://mastodon.social/api/v2/search?q={account}&limit=1&type=accounts",
+    "uri_pretty": "https://mastodon.social/api/v2/search?q={account}&type=accounts",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "\"accounts\":[]",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-C.IM",
+    "uri_check": "https://c.im/@{account}",
+    "e_code": 200,
+    "e_string": "@c.im) - C.IM</title>",
+    "m_code": 404,
+    "m_string": "<title>The page you are looking for isn&#39;t here",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-Chaos.social",
+    "uri_check": "https://chaos.social/@{account}",
+    "e_code": 200,
+    "e_string": "@chaos.social) - chaos.social</title>",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-Defcon",
+    "uri_check": "https://defcon.social/@{account}",
+    "e_code": 200,
+    "e_string": "- DEF CON Social</title>",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-mastodon",
+    "uri_check": "https://mastodon.social/@{account}",
+    "e_code": 200,
+    "e_string": "profile:username",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn't here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-meow.social",
+    "uri_check": "https://meow.social/@{account}",
+    "e_code": 200,
+    "e_string": "- the mastodon instance for creatures fluffy, scaly and otherwise</title>",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-mstdn.io",
+    "uri_check": "https://mstdn.io/@{account}",
+    "e_code": 200,
+    "e_string": "@mstdn.io) - Mastodon",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-rigcz.club",
+    "uri_check": "https://rigcz.club/@{account}",
+    "e_code": 200,
+    "e_string": "@rigcz.club",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn't here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-social_tchncs",
+    "uri_check": "https://social.tchncs.de/@{account}",
+    "e_code": 200,
+    "e_string": "profile:username",
+    "m_code": 301,
+    "m_string": "The page you are looking for isn&#39;t here",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon-Toot.Community",
+    "uri_check": "https://toot.community/@{account}",
+    "e_code": 200,
+    "e_string": "@toot.community) - toot.community</title>",
+    "m_code": 404,
+    "m_string": "The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodon.online",
+    "uri_check": "https://mastodon.online/@{account}",
+    "e_code": 200,
+    "e_string": "@mastodon.online) - Mastodon</title>",
+    "m_code": 404,
+    "m_string": "<title>The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Mastodonbooks.net (Mastodon Instance)",
+    "uri_check": "https://mastodonbooks.net/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://mastodonbooks.net/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "MAX",
+    "uri_check": "https://max.ru/{account}",
+    "e_code": 200,
+    "e_string": "в мессенджере MAX</title>",
+    "m_code": 200,
+    "m_string": "linkInfo:{}",
+    "cat": "social"
+  },
+  {
+    "name": "Minds",
+    "uri_check": "https://www.minds.com/api/v3/register/validate?username={account}",
+    "uri_pretty": "https://www.minds.com/{account}/",
+    "e_code": 200,
+    "e_string": "\"valid\":false",
+    "m_code": 200,
+    "m_string": "\"valid\":true",
+    "cat": "social"
+  },
+  {
+    "name": "Mix",
+    "uri_check": "https://mix.com/{account}/",
+    "e_code": 200,
+    "e_string": "<title>@",
+    "m_code": 302,
+    "m_string": "The best content from the open web, personalized.",
+    "cat": "social"
+  },
+  {
+    "name": "Mixi",
+    "uri_check": "https://mixi.jp/view_community.pl?id={account}",
+    "e_code": 200,
+    "e_string": "| mixiコミュニティ</title>",
+    "m_code": 200,
+    "m_string": "データがありません",
+    "cat": "social"
+  },
+  {
+    "name": "mssg.me",
+    "uri_check": "https://{account}.mssg.me/",
+    "e_code": 200,
+    "e_string": "property=\"og:title\"",
+    "m_code": 404,
+    "m_string": "id=\"page_404\"",
+    "cat": "social"
+  },
+  {
+    "name": "Musician.social (Mastodon Instance)",
+    "uri_check": "https://musician.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://musician.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "MyAnimeList",
+    "uri_check": "https://myanimelist.net/profile/{account}",
+    "e_code": 200,
+    "e_string": "Profile - MyAnimeList.net",
+    "m_code": 404,
+    "m_string": "<title>404 Not Found",
+    "cat": "social"
+  },
+  {
+    "name": "MyLot",
+    "uri_check": "https://www.mylot.com/{account}",
+    "e_code": 200,
+    "e_string": "on myLot</title>",
+    "m_code": 404,
+    "m_string": " / Whoops!",
+    "cat": "social"
+  },
+  {
+    "name": "MYM",
+    "uri_check": "https://mym.fans/{account}",
+    "e_code": 200,
+    "e_string": "class=\"page profile\"",
+    "m_code": 404,
+    "m_string": "class=\"page page-404\"",
+    "cat": "social"
+  },
+  {
+    "name": "MySpace",
+    "uri_check": "https://myspace.com/{account}",
+    "e_code": 200,
+    "e_string": "<!-- Profile -->",
+    "m_code": 404,
+    "m_string": "<!-- 404 -->",
+    "cat": "social"
+  },
+  {
+    "name": "Naver",
+    "uri_check": "https://blog.naver.com/{account}",
+    "e_code": 200,
+    "e_string": " : 네이버 블로그",
+    "m_code": 500,
+    "m_string": "페이지를 찾을 수 없습니다",
+    "cat": "social"
+  },
+  {
+    "name": "Neocities",
+    "uri_check": "https://neocities.org/site/{account}",
+    "e_code": 200,
+    "e_string": "noindex, follow",
+    "m_code": 404,
+    "m_string": "- Not Found</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Nifty Gateway",
+    "uri_check": "https://api.niftygateway.com/user/profile-and-offchain-nifties-by-url/?profile_url={account}",
+    "uri_pretty": "https://www.niftygateway.com/profile/{account}/",
+    "e_code": 200,
+    "e_string": "&quot;didSucceed&quot;: true",
+    "m_code": 400,
+    "m_string": "&quot;didSucceed&quot;: false",
+    "cat": "social"
+  },
+  {
+    "name": "Nightbot",
+    "uri_check": "https://api.nightbot.tv/1/channels/t/{account}",
+    "uri_pretty": "https://nightbot.tv/t/{account}/commands",
+    "e_code": 200,
+    "e_string": "\"status\":200",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "social"
+  },
+  {
+    "name": "Nih Buat Jajan",
+    "uri_check": "https://www.nihbuatjajan.com/manifest/{account}.json",
+    "uri_pretty": "https://www.nihbuatjajan.com/{account}",
+    "e_code": 200,
+    "e_string": "\"name\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Creator not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Nitecrew (Mastodon Instance)",
+    "uri_check": "https://nitecrew.rip/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://nitecrew.rip/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "nnru",
+    "uri_check": "https://{account}.www.nn.ru",
+    "e_code": 200,
+    "e_string": "<title> ",
+    "m_code": 404,
+    "m_string": "<title>Ошибка 404 -",
+    "cat": "social"
+  },
+  {
+    "name": "Note",
+    "uri_check": "https://note.com/api/v2/creators/{account}",
+    "uri_pretty": "https://note.com/{account}",
+    "e_code": 200,
+    "e_string": "\"data\":{",
+    "m_code": 404,
+    "m_string": "\"data\":\"リソースが見つかりません\"",
+    "cat": "social"
+  },
+  {
+    "name": "ok.ru",
+    "uri_check": "https://ok.ru/{account}",
+    "e_code": 200,
+    "e_string": "| OK",
+    "m_code": 404,
+    "m_string": "class=\"p404_t",
+    "cat": "social"
+  },
+  {
+    "name": "omg.lol",
+    "uri_check": "https://api.omg.lol/address/{account}/info",
+    "uri_pretty": "https://{account}.omg.lol",
+    "e_code": 200,
+    "e_string": "\"success\": true",
+    "m_code": 200,
+    "m_string": "\"success\": false",
+    "cat": "social"
+  },
+  {
+    "name": "OpenStreetMap",
+    "uri_check": "https://www.openstreetmap.org/user/{account}",
+    "e_code": 200,
+    "e_string": "Mapper since:",
+    "m_code": 404,
+    "m_string": "does not exist",
+    "cat": "social"
+  },
+  {
+    "name": "OpenStreetMap Wiki",
+    "uri_check": "https://wiki.openstreetmap.org/w/api.php?action=query&format=json&list=users&ususers={account}",
+    "uri_pretty": "https://wiki.openstreetmap.org/wiki/User:{account}",
+    "e_code": 200,
+    "e_string": "\"userid\":",
+    "m_code": 200,
+    "m_string": "\"missing\":\"\"",
+    "cat": "social"
+  },
+  {
+    "name": "palnet",
+    "uri_check": "https://www.palnet.io/@{account}/",
+    "e_code": 200,
+    "e_string": "class=\"profile-cover\"",
+    "m_code": 404,
+    "m_string": "Unknown user account!",
+    "cat": "social"
+  },
+  {
+    "name": "Parler",
+    "uri_check": "https://parler.com/user/{account}",
+    "e_code": 200,
+    "e_string": "People to Follow",
+    "m_code": 302,
+    "m_string": "join Parler today",
+    "cat": "social"
+  },
+  {
+    "name": "Peing",
+    "uri_check": "https://peing.net/en/{account}",
+    "e_code": 200,
+    "e_string": "data-route-user-id-main=''",
+    "m_code": 302,
+    "m_string": "user_is_not_found",
+    "cat": "social"
+  },
+  {
+    "name": "Peoople (Creator)",
+    "uri_check": "https://peoople.app/en/creator/{account}/",
+    "e_code": 200,
+    "e_string": "\"@type\":\"BreadcrumbList\"",
+    "m_code": 404,
+    "m_string": "id=\"__next_error__\"",
+    "cat": "social"
+  },
+  {
+    "name": "Peoople (Influencer)",
+    "uri_check": "https://peoople.app/en/influencer/{account}/",
+    "e_code": 200,
+    "e_string": "\"@type\":\"BreadcrumbList\"",
+    "m_code": 404,
+    "m_string": "id=\"__next_error__\"",
+    "cat": "social"
+  },
+  {
+    "name": "Peoople (Star)",
+    "uri_check": "https://peoople.app/en/star/{account}/",
+    "e_code": 200,
+    "e_string": "\"@type\":\"BreadcrumbList\"",
+    "m_code": 404,
+    "m_string": "id=\"__next_error__\"",
+    "cat": "social"
+  },
+  {
+    "name": "Peoople (Unicorn)",
+    "uri_check": "https://peoople.app/en/unicorn/{account}/",
+    "e_code": 200,
+    "e_string": "\"@type\":\"BreadcrumbList\"",
+    "m_code": 404,
+    "m_string": "id=\"__next_error__\"",
+    "cat": "social"
+  },
+  {
+    "name": "Pillowfort",
+    "uri_check": "https://www.pillowfort.social/{account}/json/?p=1",
+    "uri_pretty": "https://www.pillowfort.social/{account}",
+    "e_code": 200,
+    "e_string": "\"posts\":",
+    "m_code": 404,
+    "m_string": "<title>(404)</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Pinterest",
+    "uri_check": "https://www.pinterest.com/{account}/",
+    "e_code": 200,
+    "e_string": " - Profile | Pinterest",
+    "m_code": 301,
+    "m_string": "id=\"home-main-title",
+    "cat": "social"
+  },
+  {
+    "name": "pixelfed.social",
+    "uri_check": "https://pixelfed.social/{account}",
+    "e_code": 200,
+    "e_string": "- Pixelfed</title>",
+    "m_code": 404,
+    "m_string": "<title>pixelfed</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Plurk",
+    "uri_check": "https://www.plurk.com/{account}",
+    "e_code": 200,
+    "e_string": "Profile views",
+    "m_code": 200,
+    "m_string": "Register your plurk account",
+    "cat": "social"
+  },
+  {
+    "name": "Pokec",
+    "uri_check": "https://pokec.azet.sk/{account}",
+    "e_code": 200,
+    "e_string": "idReportedUser",
+    "m_code": 404,
+    "m_string": "profile--unknown_title\">Neexistujúci používateľ",
+    "cat": "social"
+  },
+  {
+    "name": "Polarsteps",
+    "uri_check": "https://www.polarsteps.com/{account}",
+    "e_code": 200,
+    "e_string": "\"user-profile\"",
+    "m_code": 200,
+    "m_string": "Ups! User not found.",
+    "cat": "social"
+  },
+  {
+    "name": "Polchat.pl",
+    "uri_check": "https://polczat.pl/forum/profile/{account}/",
+    "e_code": 200,
+    "e_string": "Historia wpisów",
+    "m_code": 200,
+    "m_string": "Wybrany użytkownik nie istnieje.",
+    "cat": "social"
+  },
+  {
+    "name": "postcrossing",
+    "uri_check": "https://www.postcrossing.com/user/{account}",
+    "e_code": 200,
+    "e_string": ", from",
+    "m_code": 404,
+    "m_string": "- Postcrossing",
+    "cat": "social"
+  },
+  {
+    "name": "Poweredbygay.social (Mastodon Instance)",
+    "uri_check": "https://poweredbygay.social/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://poweredbygay.social/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Pr0gramm",
+    "uri_check": "https://pr0gramm.com/api/profile/info?name={account}",
+    "uri_pretty": "https://pr0gramm.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"user\":",
+    "m_code": 404,
+    "m_string": "\"code\":404",
+    "cat": "social"
+  },
+  {
+    "name": "Pravda.me",
+    "uri_check": "https://pravda.me/@{account}",
+    "e_code": 200,
+    "e_string": "Социальная сеть - Правда (by mastodon)</title>",
+    "m_code": 404,
+    "m_string": "<title>The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "Pronouns.page",
+    "uri_check": "https://pronouns.page/api/profile/get/{account}?version=2",
+    "uri_pretty": "https://pronouns.page/@{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "Page was not found",
+    "cat": "social"
+  },
+  {
+    "name": "Pronouny",
+    "uri_check": "https://pronouny.xyz/api/users/profile/username/{account}",
+    "uri_pretty": "https://pronouny.xyz/users/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 400,
+    "m_string": "That user doesn't exist",
+    "cat": "social"
+  },
+  {
+    "name": "QUEER PL",
+    "uri_check": "https://queer.pl/user/{account}",
+    "e_code": 200,
+    "e_string": " - Profile</title>",
+    "m_code": 404,
+    "m_string": "Strona nie została znaleziona",
+    "cat": "social"
+  },
+  {
+    "name": "Quora",
+    "uri_check": "https://www.quora.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "Credentials",
+    "m_code": 301,
+    "m_string": "Page Not Found",
+    "cat": "social"
+  },
+  {
+    "name": "Raddle.me",
+    "uri_check": "https://raddle.me/user/{account}",
+    "e_code": 200,
+    "e_string": "sidebar__title",
+    "m_code": 404,
+    "m_string": "404 Not Found",
+    "cat": "social"
+  },
+  {
+    "name": "resumes_actorsaccess",
+    "uri_check": "https://resumes.actorsaccess.com/{account}",
+    "e_code": 200,
+    "e_string": "- Resume | Actors Access</title>",
+    "m_code": 200,
+    "m_string": "File was not found on this SERVER",
+    "cat": "social"
+  },
+  {
+    "name": "RoutineHub",
+    "uri_check": "https://routinehub.co/user/{account}",
+    "e_code": 200,
+    "e_string": "Downloads: ",
+    "m_code": 200,
+    "m_string": "A community for Apple Shortcuts</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Scored",
+    "uri_check": "https://scored.co/api/v2/user/about.json?user={account}",
+    "uri_pretty": "https://scored.co/u/{account}",
+    "e_code": 200,
+    "e_string": "\"status\":true",
+    "m_code": 200,
+    "m_string": "\"status\":false",
+    "cat": "social"
+  },
+  {
+    "name": "ScoutWiki",
+    "uri_check": "https://en.scoutwiki.org/User:{account}",
+    "e_code": 200,
+    "e_string": "NewPP limit report",
+    "m_code": 301,
+    "m_string": "is not registered",
+    "cat": "social"
+  },
+  {
+    "name": "SEOClerks",
+    "uri_check": "https://www.seoclerks.com/user/{account}",
+    "e_code": 200,
+    "e_string": "<div class=\"user-info container\">",
+    "m_code": 302,
+    "m_string": "<title>SEO Marketplace",
+    "cat": "social"
+  },
+  {
+    "name": "Shikimori",
+    "uri_check": "https://shikimori.io/{account}",
+    "e_code": 200,
+    "e_string": "class=\"profile-head\"",
+    "m_code": 404,
+    "m_string": "class=\"error-404\"",
+    "cat": "social"
+  },
+  {
+    "name": "slides",
+    "uri_check": "https://slides.com/{account}",
+    "e_code": 200,
+    "e_string": "Presentations by",
+    "m_code": 404,
+    "m_string": "You may have mistyped the address",
+    "cat": "social"
+  },
+  {
+    "name": "Slideshare",
+    "uri_check": "https://www.slideshare.net/{account}",
+    "e_code": 200,
+    "e_string": "data-testid=\"report-button\"",
+    "m_code": 200,
+    "m_string": "id=\"username-available\"",
+    "cat": "social"
+  },
+  {
+    "name": "Snapchat",
+    "uri_check": "https://www.snapchat.com/@{account}",
+    "e_code": 200,
+    "e_string": "is on Snapchat!",
+    "m_code": 200,
+    "m_string": "NOT_FOUND",
+    "cat": "social"
+  },
+  {
+    "name": "soc.citizen4.eu",
+    "uri_check": "https://soc.citizen4.eu/profile/{account}/profile",
+    "e_code": 200,
+    "e_string": "@soc.citizen4.eu",
+    "m_code": 404,
+    "m_string": "Nie znaleziono",
+    "cat": "social"
+  },
+  {
+    "name": "social.bund.de",
+    "uri_check": "https://social.bund.de/@{account}",
+    "e_code": 200,
+    "e_string": "@social.bund.de) - social.bund.de</title>",
+    "m_code": 404,
+    "m_string": "<title>The page you are looking for isn&#39;t here.",
+    "cat": "social"
+  },
+  {
+    "name": "solo.to",
+    "uri_check": "https://solo.to/{account}",
+    "e_code": 200,
+    "e_string": "create your own page",
+    "m_code": 404,
+    "m_string": "The page you're looking for isn't here.",
+    "cat": "social"
+  },
+  {
+    "name": "Speaker Deck",
+    "uri_check": "https://speakerdeck.com/{account}/",
+    "e_code": 200,
+    "e_string": ") on Speaker Deck</title>",
+    "m_code": 404,
+    "m_string": "User Not Found - Speaker Deck",
+    "cat": "social"
+  },
+  {
+    "name": "szmer.info",
+    "uri_check": "https://szmer.info/u/{account}",
+    "e_code": 200,
+    "e_string": "Joined",
+    "m_code": 200,
+    "m_string": "Code: Couldn't find that username or email.",
+    "cat": "social"
+  },
+  {
+    "name": "TamTam",
+    "uri_check": "https://tamtam.chat/{account}",
+    "e_code": 200,
+    "e_string": "deeplink=tamtam://chat/",
+    "m_code": 302,
+    "m_string": "ТамТам</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Taringa",
+    "uri_check": "https://www.taringa.net/{account}",
+    "e_code": 200,
+    "e_string": " en Taringa!</title>",
+    "m_code": 301,
+    "m_string": "Colectiva en Taringa!</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Telegram",
+    "uri_check": "https://t.me/{account}",
+    "e_code": 200,
+    "e_string": "tgme_page_title",
+    "m_code": 200,
+    "m_string": "noindex, nofollow",
+    "cat": "social"
+  },
+  {
+    "name": "Tellonym",
+    "uri_check": "https://api.tellonym.me/profiles/name/{account}",
+    "uri_pretty": "https://tellonym.me/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"code\":\"NOT_FOUND\"",
+    "cat": "social"
+  },
+  {
+    "name": "Threads",
+    "uri_check": "https://www.threads.com/@{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "social"
+  },
+  {
+    "name": "Tilde.zone (Mastodon Instance)",
+    "uri_check": "https://tilde.zone/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://tilde.zone/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Tooting.ch (Mastodon Instance)",
+    "uri_check": "https://tooting.ch/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://tooting.ch/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Trello",
+    "uri_check": "https://trello.com/1/Members/{account}",
+    "uri_pretty": "https://trello.com/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "<h1>Oh no! 404!</h1>",
+    "cat": "social"
+  },
+  {
+    "name": "tripadvisor",
+    "uri_check": "https://www.tripadvisor.com/Profile/{account}",
+    "e_code": 200,
+    "e_string": "Contributions",
+    "m_code": 404,
+    "m_string": "<div class=\"error404",
+    "cat": "social"
+  },
+  {
+    "name": "Truth Social",
+    "uri_check": "https://truthsocial.com/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://truthsocial.com/@{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Record not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Tweetapus",
+    "uri_check": "https://tweetapus.tiag.workers.dev/@{account}.json",
+    "uri_pretty": "https://tweeta.tiago.zip/@{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "\"error\": \"User not found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Twitcast",
+    "uri_check": "https://frontendapi.twitcasting.tv/users/{account}",
+    "uri_pretty": "https://twitcasting.tv/{account}",
+    "e_code": 200,
+    "e_string": "\"user\":{",
+    "m_code": 404,
+    "m_string": "\"message\":\"User Not Found\"",
+    "cat": "social"
+  },
+  {
+    "name": "twpro",
+    "uri_check": "https://twpro.jp/{account}/q-data.json",
+    "uri_pretty": "https://twpro.jp/{account}",
+    "e_code": 200,
+    "e_string": ",200,\"/",
+    "m_code": 404,
+    "m_string": ",404,\"/",
+    "cat": "social"
+  },
+  {
+    "name": "Untappd",
+    "uri_check": "https://untappd.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"cont user_profile\"",
+    "m_code": 404,
+    "m_string": "class=\"search_404\"",
+    "cat": "social"
+  },
+  {
+    "name": "USA Life",
+    "uri_check": "https://usa.life/{account}",
+    "e_code": 200,
+    "e_string": "Please log in to like, share and comment",
+    "m_code": 302,
+    "m_string": "Sorry, page not found",
+    "cat": "social"
+  },
+  {
+    "name": "uwu.ai",
+    "uri_check": "https://{account}.uwu.ai/",
+    "e_code": 200,
+    "e_string": "property=\"twitter:card\"",
+    "m_code": 404,
+    "m_string": "Sorry, the requested page could not be found.",
+    "cat": "social"
+  },
+  {
+    "name": "Vkl.world (Mastodon Instance)",
+    "uri_check": "https://vkl.world/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://vkl.world/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Vmst.io (Mastodon Instance)",
+    "uri_check": "https://vmst.io/api/v1/accounts/lookup?acct={account}",
+    "uri_pretty": "https://vmst.io/@{account}",
+    "e_code": 200,
+    "e_string": "display_name",
+    "m_code": 404,
+    "m_string": "Record not found",
+    "cat": "social"
+  },
+  {
+    "name": "Wattpad",
+    "uri_check": "https://www.wattpad.com/api/v3/users/{account}",
+    "uri_pretty": "https://www.wattpad.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 400,
+    "m_string": "\"error_code\":",
+    "cat": "social"
+  },
+  {
+    "name": "waytohey",
+    "uri_check": "https://waytohey.com/{account}",
+    "e_code": 200,
+    "e_string": "Send message</span>",
+    "m_code": 404,
+    "m_string": "Unfortunately, this page doesn&#039;t exist.",
+    "cat": "social"
+  },
+  {
+    "name": "weheartit",
+    "uri_check": "https://weheartit.com/{account}",
+    "e_code": 200,
+    "e_string": " on We Heart It</title>",
+    "m_code": 404,
+    "m_string": " (404)</title>",
+    "cat": "social"
+  },
+  {
+    "name": "Weibo",
+    "uri_check": "https://weibo.com/ajax/profile/info?custom={account}",
+    "uri_pretty": "https://weibo.com/{account}",
+    "e_code": 200,
+    "e_string": "\"user\":",
+    "m_code": 400,
+    "m_string": "<h2>400 Bad Request</h2>",
+    "cat": "social"
+  },
+  {
+    "name": "Wikidot",
+    "uri_check": "https://www.wikidot.com/user:info/{account}",
+    "e_code": 200,
+    "e_string": "<h1 class=\"profile-title\">",
+    "m_code": 200,
+    "m_string": "<div class=\"error-block\">User does not exist.</div>",
+    "cat": "social"
+  },
+  {
+    "name": "Wikimapia",
+    "uri_check": "https://wikimapia.org/user/register/?check=username&value={account}",
+    "uri_pretty": "https://wikimapia.org/user/tools/users_rating/?username={account}",
+    "e_code": 200,
+    "e_string": "\"ok\":false",
+    "m_code": 200,
+    "m_string": "\"ok\":true",
+    "cat": "social"
+  },
+  {
+    "name": "Wireclub",
+    "uri_check": "https://www.wireclub.com/users/{account}",
+    "e_code": 200,
+    "e_string": "Chat With",
+    "m_code": 301,
+    "m_string": "People - Wireclub",
+    "cat": "social"
+  },
+  {
+    "name": "Wykop",
+    "uri_check": "https://wykop.pl/ludzie/{account}",
+    "e_code": 200,
+    "e_string": "<title>Profil:",
+    "m_code": 404,
+    "m_string": "Wystąpił błąd 404.",
+    "cat": "social"
+  },
+  {
+    "name": "X",
+    "uri_check": "https://api.x.com/i/users/username_available.json?username={account}",
+    "uri_pretty": "https://x.com/{account}",
+    "e_code": 200,
+    "e_string": "\"reason\":\"taken\"",
+    "m_code": 200,
+    "m_string": "\"reason\":\"available\"",
+    "cat": "social"
+  },
+  {
+    "name": "Xing",
+    "uri_check": "https://www.xing.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "<meta data-rh=",
+    "m_code": 404,
+    "m_string": "404 Not Found | XING",
+    "cat": "social"
+  },
+  {
+    "name": "YouNow",
+    "uri_check": "https://api.younow.com/php/api/broadcast/info/user={account}",
+    "uri_pretty": "https://www.younow.com/{account}",
+    "e_code": 200,
+    "e_string": "\"userId\":",
+    "m_code": 200,
+    "m_string": "\"errorMsg\":\"No users found\"",
+    "cat": "social"
+  },
+  {
+    "name": "Zepeto",
+    "uri_check": "https://gw-napi.zepeto.io/profiles/{account}",
+    "uri_pretty": "https://web.zepeto.me/share/user/profile/{account}?language=en",
+    "e_code": 200,
+    "e_string": "zepetoId\":",
+    "m_code": 200,
+    "m_string": "errorCode\":",
+    "cat": "social"
+  },
+  {
+    "name": "zhihu",
+    "uri_check": "https://api.zhihu.com/books/people/{account}/publications?offset=0&limit=5",
+    "uri_pretty": "https://www.zhihu.com/people/{account}",
+    "e_code": 200,
+    "e_string": "\"is_start\": true",
+    "m_code": 404,
+    "m_string": "\"name\": \"NotFoundException\"",
+    "cat": "social"
+  },
+  {
+    "name": "Чатовка.net",
+    "uri_check": "https://chatovka.net/search?user_nick=+{account}&user_sex_m=on&user_sex_f=on",
+    "e_code": 200,
+    "e_string": "href=\"/user/",
+    "m_code": 200,
+    "m_string": "По Вашему запросу люди не найдены.",
+    "cat": "social"
+  },
+  {
+    "name": "ArmorGames",
+    "uri_check": "https://armorgames.com/user/{account}",
+    "e_code": 200,
+    "e_string": "about",
+    "m_code": 302,
+    "m_string": "404: Oh Noes!",
+    "cat": "gaming"
+  },
+  {
+    "name": "BIGO Live",
+    "uri_check": "https://www.bigo.tv/user/{account}",
+    "e_code": 200,
+    "e_string": "userInfo:{nickName",
+    "m_code": 200,
+    "m_string": "userInfo:{}",
+    "cat": "gaming"
+  },
+  {
+    "name": "BoardGameGeek",
+    "uri_check": "https://api.geekdo.com/api/accounts/validate/username?username={account}",
+    "uri_pretty": "https://boardgamegeek.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"message\":\"Sorry, this username is already taken.\"",
+    "m_code": 200,
+    "m_string": "\"isValid\":true",
+    "cat": "gaming"
+  },
+  {
+    "name": "cfx.re",
+    "uri_check": "https://forum.cfx.re/u/{account}.json",
+    "uri_pretty": "https://forum.cfx.re/u/{account}/summary",
+    "e_code": 200,
+    "e_string": "created_at",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found.",
+    "cat": "gaming"
+  },
+  {
+    "name": "Cytoid",
+    "uri_check": "https://cytoid.io/profile/{account}",
+    "e_code": 200,
+    "e_string": "Joined",
+    "m_code": 404,
+    "m_string": "Profile not found",
+    "cat": "gaming"
+  },
+  {
+    "name": "DFG",
+    "uri_check": "https://www.dfg.com.br/user/{account}",
+    "e_code": 200,
+    "e_string": "class=\"container user-information\"",
+    "m_code": 404,
+    "m_string": "content=\"https://www.dfg.com.br/Layout/HandleStatusCode/404\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "Diablo",
+    "uri_check": "https://diablo2.io/member/{account}/",
+    "e_code": 200,
+    "e_string": "Viewing profile - ",
+    "m_code": 404,
+    "m_string": "The requested user does not exist",
+    "cat": "gaming"
+  },
+  {
+    "name": "Dota2.ru",
+    "uri_check": "https://dota2.ru/forum/search/?type=user&keywords={account}&sort_by=username",
+    "e_code": 200,
+    "e_string": "class=\"forum-section__item forum-section__item--first\"",
+    "m_code": 200,
+    "m_string": "id=\"no-activity-posts\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "DOTAFire",
+    "uri_check": "https://www.dotafire.com/ajax/searchSite?text={account}&search=members",
+    "e_code": 200,
+    "e_string": "href=\"/profile/",
+    "m_code": 200,
+    "m_string": ">No results found</span>",
+    "cat": "gaming"
+  },
+  {
+    "name": "FACEIT",
+    "uri_check": "https://www.faceit.com/api/users/v1/nicknames/{account}",
+    "uri_pretty": "https://www.faceit.com/en/players/{account}",
+    "e_code": 200,
+    "e_string": "\"result\":\"OK\"",
+    "m_code": 404,
+    "m_string": "\"message\":\"user not found\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "Fortnite Tracker",
+    "uri_check": "https://fortnitetracker.com/profile/all/{account}",
+    "e_code": 200,
+    "e_string": "s Fortnite Stats - Fortnite Tracker",
+    "m_code": 404,
+    "m_string": "Fortnite Player Stats -",
+    "cat": "gaming"
+  },
+  {
+    "name": "Game Jolt",
+    "uri_check": "https://gamejolt.com/site-api/web/profile/@{account}/",
+    "uri_pretty": "https://gamejolt.com/@{account}",
+    "e_code": 200,
+    "e_string": "created_on",
+    "m_code": 404,
+    "m_string": "null,",
+    "cat": "gaming"
+  },
+  {
+    "name": "Gamer DVR",
+    "uri_check": "https://gamerdvr.com/gamer/{account}",
+    "e_code": 200,
+    "e_string": "class=\"gamerpic\"",
+    "m_code": 302,
+    "m_string": "<body>You are being <",
+    "cat": "gaming"
+  },
+  {
+    "name": "Gamespot",
+    "uri_check": "https://www.gamespot.com/profile/{account}/summary/activity/?ajax",
+    "uri_pretty": "https://www.gamespot.com/profile/{account}/",
+    "e_code": 200,
+    "e_string": "\"success\":true",
+    "m_code": 200,
+    "m_string": "\"success\":false",
+    "cat": "gaming"
+  },
+  {
+    "name": "GDBrowser",
+    "uri_check": "https://gdbrowser.com/api/profile/{account}",
+    "uri_pretty": "https://gdbrowser.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"accountID\":",
+    "m_code": 500,
+    "m_string": "-1",
+    "cat": "gaming"
+  },
+  {
+    "name": "GOG",
+    "uri_check": "https://www.gog.com/u/{account}",
+    "e_code": 200,
+    "e_string": "window.profilesData.profileUser",
+    "m_code": 302,
+    "m_string": "href=\"http://www.gog.com/404\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "Goodgame_Russia",
+    "uri_check": "https://goodgame.ru/channel/{account}/",
+    "e_code": 200,
+    "e_string": "channel_id",
+    "m_code": 400,
+    "m_string": "Такой страницы не существует",
+    "cat": "gaming"
+  },
+  {
+    "name": "GTAinside.com",
+    "uri_check": "https://www.gtainside.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-profile-name\"",
+    "m_code": 404,
+    "m_string": "<title>Page not found - 404</title>",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.com",
+    "uri_check": "https://www.habbo.com/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.com.br",
+    "uri_check": "https://www.habbo.com.br/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.com.br/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.com.tr",
+    "uri_check": "https://www.habbo.com.tr/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.com.tr/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.de",
+    "uri_check": "https://www.habbo.de/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.de/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.es",
+    "uri_check": "https://www.habbo.es/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.es/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.fi",
+    "uri_check": "https://www.habbo.fi/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.fi/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.fr",
+    "uri_check": "https://www.habbo.fr/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.fr/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.it",
+    "uri_check": "https://www.habbo.it/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.it/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habbo.nl",
+    "uri_check": "https://www.habbo.nl/api/public/users?name={account}",
+    "uri_pretty": "https://www.habbo.nl/profile/{account}",
+    "e_code": 200,
+    "e_string": "uniqueId\":",
+    "m_code": 404,
+    "m_string": "error\": \"not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Habtium",
+    "uri_check": "https://habtium.es/{account}",
+    "e_code": 200,
+    "e_string": "<div class=\"profile-info",
+    "m_code": 404,
+    "m_string": "<h1 class=\"section red\">Oops!",
+    "cat": "gaming"
+  },
+  {
+    "name": "itch.io",
+    "uri_check": "https://itch.io/profile/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user_data\"",
+    "m_code": 404,
+    "m_string": "class=\"not_found_page page_widget base_widget\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "Jeuxvideo",
+    "uri_check": "https://www.jeuxvideo.com/profil/{account}?mode=infos",
+    "e_code": 200,
+    "e_string": "- jeuxvideo.com",
+    "m_code": 404,
+    "m_string": "rence des gamers",
+    "cat": "gaming"
+  },
+  {
+    "name": "Kongregate",
+    "uri_check": "https://www.kongregate.com/accounts/{account}",
+    "e_code": 200,
+    "e_string": "Member Since",
+    "m_code": 404,
+    "m_string": "Sorry, no account with that name was found",
+    "cat": "gaming"
+  },
+  {
+    "name": "lichess.org",
+    "uri_check": "https://lichess.org/api/player/autocomplete?term={account}&exists=1",
+    "uri_pretty": "https://lichess.org/@/{account}",
+    "e_code": 200,
+    "e_string": "true",
+    "m_code": 200,
+    "m_string": "false",
+    "cat": "gaming"
+  },
+  {
+    "name": "LoLProfile",
+    "uri_check": "https://lolprofile.net/search/world/{account}-world",
+    "e_code": 200,
+    "e_string": "class=\"content sw\">",
+    "m_code": 200,
+    "m_string": "We could not find any results, please try again later or check your input.",
+    "cat": "gaming"
+  },
+  {
+    "name": "lowcygier.pl",
+    "uri_check": "https://bazar.lowcygier.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Zarejestrowany",
+    "m_code": 404,
+    "m_string": "Błąd 404 - Podana strona nie istnieje",
+    "cat": "gaming"
+  },
+  {
+    "name": "MCUUID (Minecraft)",
+    "uri_check": "https://playerdb.co/api/player/minecraft/{account}",
+    "uri_pretty": "https://mcuuid.net/?q={account}",
+    "e_code": 200,
+    "e_string": "Successfully found player by given ID.",
+    "m_code": 200,
+    "m_string": "minecraft.api_failure",
+    "cat": "gaming"
+  },
+  {
+    "name": "Minecraft List",
+    "uri_check": "https://minecraftlist.com/api/legacy/players/{account}",
+    "uri_pretty": "https://minecraftlist.com/players/{account}",
+    "e_code": 200,
+    "e_string": "\"found\":true",
+    "m_code": 200,
+    "m_string": "\"found\":false",
+    "cat": "gaming"
+  },
+  {
+    "name": "Mmorpg",
+    "uri_check": "https://forums.mmorpg.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "MMORPG.com Forums",
+    "m_code": 404,
+    "m_string": "404 Not Not_Found",
+    "cat": "gaming"
+  },
+  {
+    "name": "MobileGTA.net",
+    "uri_check": "https://www.mobilegta.net/en/user/{account}",
+    "e_code": 200,
+    "e_string": "userpage_user",
+    "m_code": 200,
+    "m_string": "<h1>404 Not Found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Mod DB",
+    "uri_check": "https://www.moddb.com/html/scripts/autocomplete.php?a=username&q={account}",
+    "uri_pretty": "https://www.moddb.com/members/{account}",
+    "e_code": 200,
+    "e_string": "\"available\":false",
+    "m_code": 200,
+    "m_string": "\"available\":true",
+    "cat": "gaming"
+  },
+  {
+    "name": "Moxfield",
+    "uri_check": "https://api2.moxfield.com/v1/users/{account}",
+    "uri_pretty": "https://www.moxfield.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"userName\":",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "gaming"
+  },
+  {
+    "name": "Newgrounds",
+    "uri_check": "https://{account}.newgrounds.com/",
+    "e_code": 200,
+    "e_string": "user-header-name",
+    "m_code": 404,
+    "m_string": "Whoops, that's a swing and a miss!",
+    "cat": "gaming"
+  },
+  {
+    "name": "OP.GG",
+    "uri_check": "https://eune.op.gg/summoners/eune/{account}",
+    "e_code": 200,
+    "e_string": "- Summoner Stats - League of Legends",
+    "m_code": 200,
+    "m_string": "Guide - OP.GG",
+    "cat": "gaming"
+  },
+  {
+    "name": "Origins.Habbo.com",
+    "uri_check": "https://origins.habbo.com/api/public/users?name={account}",
+    "e_code": 200,
+    "e_string": "uniqueId",
+    "m_code": 404,
+    "m_string": "not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Origins.Habbo.com.br",
+    "uri_check": "https://origins.habbo.com.br/api/public/users?name={account}",
+    "e_code": 200,
+    "e_string": "uniqueId",
+    "m_code": 404,
+    "m_string": "not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Origins.Habbo.es",
+    "uri_check": "https://origins.habbo.es/api/public/users?name={account}",
+    "e_code": 200,
+    "e_string": "uniqueId",
+    "m_code": 404,
+    "m_string": "not-found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Playstation Network",
+    "uri_check": "https://psnprofiles.com/xhr/search/users?q={account}",
+    "uri_pretty": "https://psnprofiles.com/{account}",
+    "e_code": 200,
+    "e_string": "<div class=\"progress-bar small level\">",
+    "m_code": 200,
+    "m_string": "We couldn't find anything ",
+    "cat": "gaming"
+  },
+  {
+    "name": "Plink",
+    "uri_check": "https://plink.gg/user/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-page\"",
+    "m_code": 404,
+    "m_string": "<title>PLINK - 404 Page not found</title>",
+    "cat": "gaming"
+  },
+  {
+    "name": "pokemonshowdown",
+    "uri_check": "https://pokemonshowdown.com/users/{account}",
+    "e_code": 200,
+    "e_string": "Official ladder",
+    "m_code": 404,
+    "m_string": " (Unregistered)",
+    "cat": "gaming"
+  },
+  {
+    "name": "polygon",
+    "uri_check": "https://www.polygon.com/users/{account}",
+    "e_code": 200,
+    "e_string": "- Polygon",
+    "m_code": 404,
+    "m_string": "404 Not found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Roberts Space Industries",
+    "uri_check": "https://robertsspaceindustries.com/community-hub/user/{account}",
+    "e_code": 200,
+    "e_string": "Query\",\"creator",
+    "m_code": 404,
+    "m_string": "\"/404\",\"query",
+    "cat": "gaming"
+  },
+  {
+    "name": "SimplePlanes",
+    "uri_check": "https://www.simpleplanes.com/u/{account}",
+    "e_code": 200,
+    "e_string": "<h5>joined",
+    "m_code": 302,
+    "m_string": "<title>SimplePlanes Airplanes</title>",
+    "cat": "gaming"
+  },
+  {
+    "name": "speedrun",
+    "uri_check": "https://www.speedrun.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "Runs - ",
+    "m_code": 404,
+    "m_string": "<title>speedrun.com",
+    "cat": "gaming"
+  },
+  {
+    "name": "sporcle",
+    "uri_check": "https://www.sporcle.com/user/{account}/people/",
+    "e_code": 200,
+    "e_string": "'s Sporcle Friends",
+    "m_code": 301,
+    "m_string": "This Sporcle user cannot be found.",
+    "cat": "gaming"
+  },
+  {
+    "name": "SteamGifts",
+    "uri_check": "https://www.steamgifts.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"identifier\":",
+    "m_code": 301,
+    "m_string": "",
+    "cat": "gaming"
+  },
+  {
+    "name": "TETR.IO",
+    "uri_check": "https://ch.tetr.io/api/users/{account}",
+    "uri_pretty": "https://ch.tetr.io/u/{account}",
+    "e_code": 200,
+    "e_string": "\"success\":true",
+    "m_code": 404,
+    "m_string": "\"success\":false",
+    "cat": "gaming"
+  },
+  {
+    "name": "TF2 Backpack Examiner",
+    "uri_check": "https://www.tf2items.com/id/{account}",
+    "e_code": 200,
+    "e_string": "var profileId",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "gaming"
+  },
+  {
+    "name": "TruckersMP",
+    "uri_check": "https://truckersmp.com/user/search?search={account}",
+    "e_code": 200,
+    "e_string": "class=\"team-v2\"",
+    "m_code": 200,
+    "m_string": "<h4>Could not find any member using these credentials</h4>",
+    "cat": "gaming"
+  },
+  {
+    "name": "TruckersMP.Ru",
+    "uri_check": "https://truckersmp.ru/{account}",
+    "e_code": 200,
+    "e_string": "class=\"b-user-page\"",
+    "m_code": 404,
+    "m_string": "class=\"b-handler-error-404\"",
+    "cat": "gaming"
+  },
+  {
+    "name": "Twitch",
+    "uri_check": "https://twitchtracker.com/{account}",
+    "uri_pretty": "https://twitch.tv/{account}/",
+    "e_code": 200,
+    "e_string": "Overview</a>",
+    "m_code": 404,
+    "m_string": "<title>404 Page Not Found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Warmerise",
+    "uri_check": "https://warmerise.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "<div id='profile_photo",
+    "m_code": 404,
+    "m_string": "<h2>Page Not Found",
+    "cat": "gaming"
+  },
+  {
+    "name": "wordnik",
+    "uri_check": "https://www.wordnik.com/users/{account}",
+    "e_code": 200,
+    "e_string": "Welcome,",
+    "m_code": 404,
+    "m_string": "Wordnik: Page Not Found",
+    "cat": "gaming"
+  },
+  {
+    "name": "Wowhead",
+    "uri_check": "https://www.wowhead.com/user={account}",
+    "e_code": 200,
+    "e_string": " Profile - Wowhead",
+    "m_code": 404,
+    "m_string": "Error - Wowhead",
+    "cat": "gaming"
+  },
+  {
+    "name": "Xbox Gamertag",
+    "uri_check": "https://www.xboxgamertag.com/search/{account}",
+    "e_code": 200,
+    "e_string": "Games Played",
+    "m_code": 404,
+    "m_string": "Gamertag doesn't exist",
+    "cat": "gaming"
+  },
+  {
+    "name": "Aparat",
+    "uri_check": "https://www.aparat.com/api/fa/v1/user/user/information/username/{account}",
+    "uri_pretty": "https://www.aparat.com/{account}",
+    "e_code": 200,
+    "e_string": "\"data\":{",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "video"
+  },
+  {
+    "name": "cda.pl",
+    "uri_check": "https://www.cda.pl/{account}",
+    "e_code": 200,
+    "e_string": "Foldery",
+    "m_code": 200,
+    "m_string": "Strona na którą chcesz wejść nie istnieje",
+    "cat": "video"
+  },
+  {
+    "name": "Dailymotion",
+    "uri_check": "https://api.dailymotion.com/user/{account}?fields=id,username,screenname,description,avatar_720_url,cover_250_url,followers_total,following_total,videos_total,country,created_time,verified,url",
+    "uri_pretty": "https://www.dailymotion.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"code\":404",
+    "cat": "video"
+  },
+  {
+    "name": "Periscope",
+    "uri_check": "https://www.periscope.tv/{account}",
+    "e_code": 200,
+    "e_string": "<label>Followers",
+    "m_code": 404,
+    "m_string": "Sorry, this page doesn’t exist",
+    "cat": "video"
+  },
+  {
+    "name": "Sepia Search (PeerTube)",
+    "uri_check": "https://sepiasearch.org/api/v1/search/video-channels?search=%22{account}%22&start=0&count=10",
+    "uri_pretty": "https://sepiasearch.org/search?search=%22{account}%22&page=1&resultType=channels",
+    "e_code": 200,
+    "e_string": "\"data\":[{",
+    "m_code": 200,
+    "m_string": "\"data\":[]",
+    "cat": "video"
+  },
+  {
+    "name": "Vine",
+    "uri_check": "https://vine.co/api/users/profiles/vanity/{account}",
+    "uri_pretty": "https://vine.co/{account}",
+    "e_code": 200,
+    "e_string": "userId",
+    "m_code": 404,
+    "m_string": "That record does not exist",
+    "cat": "video"
+  },
+  {
+    "name": "YouTube Channel",
+    "uri_check": "https://www.youtube.com/c/{account}/about",
+    "e_code": 200,
+    "e_string": "joinedDateText",
+    "m_code": 404,
+    "m_string": "<title>404 Not Found",
+    "cat": "video"
+  },
+  {
+    "name": "YouTube User",
+    "uri_check": "https://www.youtube.com/user/{account}/about",
+    "e_code": 200,
+    "e_string": "joinedDateText",
+    "m_code": 404,
+    "m_string": "<title>404 Not Found",
+    "cat": "video"
+  },
+  {
+    "name": "YouTube User2",
+    "uri_check": "https://www.youtube.com/@{account}",
+    "e_code": 200,
+    "e_string": "canonicalBaseUrl",
+    "m_code": 404,
+    "m_string": "<title>404 Not Found</title>",
+    "cat": "video"
+  },
+  {
+    "name": "Audiojungle",
+    "uri_check": "https://audiojungle.net/user/{account}",
+    "e_code": 200,
+    "e_string": "s profile on AudioJungle",
+    "m_code": 404,
+    "m_string": "404 - Nothing to see here",
+    "cat": "music"
+  },
+  {
+    "name": "Bandlab",
+    "uri_check": "https://www.bandlab.com/api/v1.3/users/{account}",
+    "uri_pretty": "https://www.bandlab.com/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "Couldn’t find any matching element, it might be deleted",
+    "cat": "music"
+  },
+  {
+    "name": "Discogs",
+    "uri_check": "https://api.discogs.com/users/{account}",
+    "uri_pretty": "https://www.discogs.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"message\": \"User does not exist or may have been deleted.\"",
+    "cat": "music"
+  },
+  {
+    "name": "freesound",
+    "uri_check": "https://freesound.org/people/{account}/section/stats/?ajax=1",
+    "uri_pretty": "https://freesound.org/people/{account}/",
+    "e_code": 200,
+    "e_string": "forum posts",
+    "m_code": 404,
+    "m_string": "<h1>Page not found</h1>",
+    "cat": "music"
+  },
+  {
+    "name": "Genius (Artist)",
+    "uri_check": "https://genius.com/artists/{account}",
+    "e_code": 200,
+    "e_string": "class=\"profile_header\"",
+    "m_code": 404,
+    "m_string": "class=\"render_404\"",
+    "cat": "music"
+  },
+  {
+    "name": "Genius (User)",
+    "uri_check": "https://genius.com/{account}",
+    "e_code": 200,
+    "e_string": "class=\"profile_header\"",
+    "m_code": 404,
+    "m_string": "class=\"render_404\"",
+    "cat": "music"
+  },
+  {
+    "name": "gpodder.net",
+    "uri_check": "https://gpodder.net/user/{account}/",
+    "e_code": 200,
+    "e_string": "mdash; gpodder.net",
+    "m_code": 404,
+    "m_string": "404 - Not found",
+    "cat": "music"
+  },
+  {
+    "name": "Magix",
+    "uri_check": "https://www.magix.info/us/users/profile/{account}/",
+    "e_code": 200,
+    "e_string": "About me",
+    "m_code": 200,
+    "m_string": "Page not found",
+    "cat": "music"
+  },
+  {
+    "name": "Mixlr",
+    "uri_check": "https://api.mixlr.com/users/{account}",
+    "uri_pretty": "https://mixlr.com/{account}/",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Resource not found\"",
+    "cat": "music"
+  },
+  {
+    "name": "musictraveler",
+    "uri_check": "https://www.musictraveler.com/en/users/{account}/",
+    "e_code": 200,
+    "e_string": "on Music Traveler</title>",
+    "m_code": 404,
+    "m_string": "<title>Page Not found</title>",
+    "cat": "music"
+  },
+  {
+    "name": "my_instants",
+    "uri_check": "https://www.myinstants.com/en/profile/{account}/",
+    "e_code": 200,
+    "e_string": " | Myinstants</title>",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "music"
+  },
+  {
+    "name": "setlist.fm",
+    "uri_check": "https://www.setlist.fm/user/{account}",
+    "e_code": 200,
+    "e_string": "s setlist.fm | setlist.fm</title>",
+    "m_code": 404,
+    "m_string": "Sorry, the page you requested doesn't exist",
+    "cat": "music"
+  },
+  {
+    "name": "smule",
+    "uri_check": "https://www.smule.com/api/profile/?handle={account}",
+    "uri_pretty": "https://www.smule.com/{account}",
+    "e_code": 200,
+    "e_string": "account_id",
+    "m_code": 400,
+    "m_string": "code\": 65",
+    "cat": "music"
+  },
+  {
+    "name": "Spotify",
+    "uri_check": "https://open.spotify.com/user/{account}",
+    "e_code": 200,
+    "e_string": "content=\"profile\"",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "music"
+  },
+  {
+    "name": "stats.fm",
+    "uri_check": "https://api.stats.fm/api/v1/users/{account}",
+    "uri_pretty": "https://stats.fm/{account}",
+    "e_code": 200,
+    "e_string": "\"item\":{",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "music"
+  },
+  {
+    "name": "TRAKTRAIN",
+    "uri_check": "https://traktrain.com/{account}",
+    "e_code": 200,
+    "e_string": "id=\"userId\"",
+    "m_code": 404,
+    "m_string": "class=\"title-404\"",
+    "cat": "music"
+  },
+  {
+    "name": "tunefind",
+    "uri_check": "https://www.tunefind.com/api-request/account/profile?userName={account}",
+    "uri_pretty": "https://www.tunefind.com/user/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"user-stats-engagement\":",
+    "m_code": 404,
+    "m_string": "\"code\":\"not_found\"",
+    "cat": "music"
+  },
+  {
+    "name": "Chamsko",
+    "uri_check": "https://www.chamsko.pl/profil/{account}",
+    "e_code": 200,
+    "e_string": "W serwisie od",
+    "m_code": 404,
+    "m_string": "Strona nie istnieje.",
+    "cat": "images"
+  },
+  {
+    "name": "crevado",
+    "uri_check": "https://{account}.crevado.com/",
+    "e_code": 200,
+    "e_string": "Portfolio",
+    "m_code": 404,
+    "m_string": "Site not found :-(",
+    "cat": "images"
+  },
+  {
+    "name": "Demotywatory",
+    "uri_check": "https://demotywatory.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Z nami od:",
+    "m_code": 200,
+    "m_string": "Użytkownik o podanym pseudonimie nie istnieje.",
+    "cat": "images"
+  },
+  {
+    "name": "diigo",
+    "uri_check": "https://www.diigo.com/interact_api/load_profile_info?name={account}",
+    "uri_pretty": "https://www.diigo.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "regist_at",
+    "m_code": 200,
+    "m_string": "{}",
+    "cat": "images"
+  },
+  {
+    "name": "Faktopedia",
+    "uri_check": "https://faktopedia.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Zamieszcza fakty od:",
+    "m_code": 200,
+    "m_string": "Nie znaleziono użytkownika o podanym loginie.",
+    "cat": "images"
+  },
+  {
+    "name": "Fur Affinity",
+    "uri_check": "https://www.furaffinity.net/user/{account}/",
+    "e_code": 200,
+    "e_string": "<userpage-nav-header>",
+    "m_code": 200,
+    "m_string": "<h2>System Error</h2>",
+    "cat": "images"
+  },
+  {
+    "name": "Giphy (Channel)",
+    "uri_check": "https://giphy.com/channel/{account}",
+    "e_code": 200,
+    "e_string": "\\\"user_id\\\"",
+    "m_code": 404,
+    "m_string": "404 Not Found",
+    "cat": "images"
+  },
+  {
+    "name": "ImageShack",
+    "uri_check": "https://imageshack.com/user/{account}",
+    "e_code": 200,
+    "e_string": "s Images</title>",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "images"
+  },
+  {
+    "name": "iMGSRC.RU",
+    "uri_check": "https://imgsrc.ru/main/user.php?lang=ru&user={account}",
+    "e_code": 200,
+    "e_string": "Присоединился",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "images"
+  },
+  {
+    "name": "Imgur",
+    "uri_check": "https://api.imgur.com/account/v1/accounts/{account}?client_id=546c25a59c58ad7",
+    "uri_pretty": "https://imgur.com/user/{account}/about",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "\"code\":\"404\"",
+    "cat": "images"
+  },
+  {
+    "name": "JBZD",
+    "uri_check": "https://jbzd.com.pl/uzytkownik/{account}",
+    "e_code": 200,
+    "e_string": "Dzidy użytkownika",
+    "m_code": 404,
+    "m_string": "Błąd 404",
+    "cat": "images"
+  },
+  {
+    "name": "kwejk.pl",
+    "uri_check": "https://kwejk.pl/uzytkownik/{account}#/tablica/",
+    "e_code": 200,
+    "e_string": "Kwejki użytkownika",
+    "m_code": 404,
+    "m_string": "404 - strona nie została znaleziona - KWEJK.pl",
+    "cat": "images"
+  },
+  {
+    "name": "Mistrzowie",
+    "uri_check": "https://mistrzowie.org/user/{account}",
+    "e_code": 200,
+    "e_string": "Profil użytkownika",
+    "m_code": 200,
+    "m_string": "Nie znaleziono użytkownika o podanym loginie.",
+    "cat": "images"
+  },
+  {
+    "name": "Motokiller",
+    "uri_check": "https://mklr.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Zamieszcza materiały od:",
+    "m_code": 200,
+    "m_string": "Nie znaleziono użytkownika o podanym loginie.",
+    "cat": "images"
+  },
+  {
+    "name": "shutterstock",
+    "uri_check": "https://www.shutterstock.com/g/{account}",
+    "e_code": 200,
+    "e_string": "| Shutterstock",
+    "m_code": 404,
+    "m_string": "Well, this is unexpected...",
+    "cat": "images"
+  },
+  {
+    "name": "SmugMug",
+    "uri_check": "https://{account}.smugmug.com",
+    "e_code": 200,
+    "e_string": "schema.org/Person",
+    "m_code": 404,
+    "m_string": "schema.org/Thing",
+    "cat": "images"
+  },
+  {
+    "name": "Tenor",
+    "uri_check": "https://tenor.com/users/{account}",
+    "e_code": 200,
+    "e_string": "class=\"ProfilePage page\"",
+    "m_code": 404,
+    "m_string": "class=\"error-page container page\"",
+    "cat": "images"
+  },
+  {
+    "name": "tumblr",
+    "uri_check": "https://www.tumblr.com/{account}",
+    "e_code": 200,
+    "e_string": "\"queryKey\":[\"user-info",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "images"
+  },
+  {
+    "name": "unsplash",
+    "uri_check": "https://unsplash.com/@{account}",
+    "e_code": 200,
+    "e_string": "| Unsplash Photo Community",
+    "m_code": 404,
+    "m_string": "Hm, the page you were looking for doesn't seem to exist anymore.",
+    "cat": "images"
+  },
+  {
+    "name": "Weasyl",
+    "uri_check": "https://www.weasyl.com/~{account}",
+    "e_code": 200,
+    "e_string": "profile — Weasyl</title>",
+    "m_code": 404,
+    "m_string": "This user doesn't seem to be in our database.",
+    "cat": "images"
+  },
+  {
+    "name": "ACF",
+    "uri_check": "https://support.advancedcustomfields.com/forums/users/{account}/",
+    "e_code": 200,
+    "e_string": "bbp-user-body",
+    "m_code": 404,
+    "m_string": "<title>Page Not Found - ACF Support</title>",
+    "cat": "coding"
+  },
+  {
+    "name": "asciinema",
+    "uri_check": "https://asciinema.org/~{account}",
+    "e_code": 200,
+    "e_string": "class=\"profile-page\"",
+    "m_code": 404,
+    "m_string": "<h1>404 Not Found</h1>",
+    "cat": "coding"
+  },
+  {
+    "name": "AtCoder",
+    "uri_check": "https://atcoder.jp/users/{account}",
+    "e_code": 200,
+    "e_string": "<h3>Contest Status</h3>",
+    "m_code": 404,
+    "m_string": ">404 Page Not Found</h1>",
+    "cat": "coding"
+  },
+  {
+    "name": "Bitbucket",
+    "uri_check": "https://bitbucket.org/!api/2.0/repositories/{account}?page=1&pagelen=25&sort=-updated_on&q=&fields=-values.owner%2C-values.workspace",
+    "uri_pretty": "https://bitbucket.org/{account}/workspace/repositories/",
+    "e_code": 200,
+    "e_string": "\"full_name\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"No workspace with identifier",
+    "cat": "coding"
+  },
+  {
+    "name": "CodeChef",
+    "uri_check": "https://www.codechef.com/users/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-profile-container\"",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "coding"
+  },
+  {
+    "name": "Codeforces",
+    "uri_check": "https://codeforces.com/api/user.info?handles={account}",
+    "uri_pretty": "https://codeforces.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"status\":\"OK\"",
+    "m_code": 400,
+    "m_string": "\"status\":\"FAILED\"",
+    "cat": "coding"
+  },
+  {
+    "name": "codementor",
+    "uri_check": "https://www.codementor.io/@{account}",
+    "e_code": 200,
+    "e_string": "ABOUT ME",
+    "m_code": 404,
+    "m_string": "404/favicon.png",
+    "cat": "coding"
+  },
+  {
+    "name": "CodePen",
+    "uri_check": "https://codepen.io/{account}",
+    "e_code": 200,
+    "e_string": "property=\"og:url\"",
+    "m_code": 404,
+    "m_string": "data-test-id=\"text-404\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Coderwall",
+    "uri_check": "https://coderwall.com/{account}/",
+    "e_code": 200,
+    "e_string": "s profile |",
+    "m_code": 404,
+    "m_string": "404! Our feels when that url is used",
+    "cat": "coding"
+  },
+  {
+    "name": "CodeSandbox",
+    "uri_check": "https://codesandbox.io/api/v1/users/{account}",
+    "uri_pretty": "https://codesandbox.io/u/{account}",
+    "e_code": 200,
+    "e_string": "\"data\":",
+    "m_code": 422,
+    "m_string": "Could not find user with username",
+    "cat": "coding"
+  },
+  {
+    "name": "Codewars",
+    "uri_check": "https://www.codewars.com/api/v1/users/{account}",
+    "uri_pretty": "https://www.codewars.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"reason\":\"not found\"",
+    "cat": "coding"
+  },
+  {
+    "name": "dev.to",
+    "uri_check": "https://dev.to/api/users/by_username?url={account}",
+    "uri_pretty": "https://dev.to/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "coding"
+  },
+  {
+    "name": "devRant",
+    "uri_check": "https://devrant.com/api/get-user-id?app=3&username={account}",
+    "uri_pretty": "https://devrant.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"success\":true",
+    "m_code": 400,
+    "m_string": "\"success\":false",
+    "cat": "coding"
+  },
+  {
+    "name": "Docker Hub (Organization)",
+    "uri_check": "https://hub.docker.com/v2/orgs/{account}/",
+    "uri_pretty": "https://hub.docker.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"uuid\":",
+    "m_code": 404,
+    "m_string": "\"orgname\":[\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Docker Hub (User)",
+    "uri_check": "https://hub.docker.com/v2/users/{account}/",
+    "uri_pretty": "https://hub.docker.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"uuid\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"User not found\"",
+    "cat": "coding"
+  },
+  {
+    "name": "freeCodeCamp",
+    "uri_check": "https://api.freecodecamp.org/users/get-public-profile?username={account}",
+    "uri_pretty": "https://www.freecodecamp.org/{account}",
+    "e_code": 200,
+    "e_string": "\"user\":",
+    "m_code": 404,
+    "m_string": "{}",
+    "cat": "coding"
+  },
+  {
+    "name": "GeeksForGeeks",
+    "uri_check": "https://authapi.geeksforgeeks.org/api-get/user-profile-info/?handle={account}",
+    "uri_pretty": "https://www.geeksforgeeks.org/profile/{account}/",
+    "e_code": 200,
+    "e_string": "\"message\":\"data retrieved successfully\"",
+    "m_code": 400,
+    "m_string": "\"message\":\"User not found!\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Gitee",
+    "uri_check": "https://gitee.com/{account}",
+    "e_code": 200,
+    "e_string": "class=\"ui container user_page\"",
+    "m_code": 404,
+    "m_string": "class=\"container error midCenter\"",
+    "cat": "coding"
+  },
+  {
+    "name": "GNOME (Shell Extensions)",
+    "uri_check": "https://extensions.gnome.org/accounts/profile/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-details\"",
+    "m_code": 404,
+    "m_string": "<h3>404 - Page not Found</h3>",
+    "cat": "coding"
+  },
+  {
+    "name": "Habr (Q&A)",
+    "uri_check": "https://qna.habr.com/user/{account}",
+    "e_code": 200,
+    "e_string": "class=\"page-header__info\"",
+    "m_code": 404,
+    "m_string": "icon_error_404",
+    "cat": "coding"
+  },
+  {
+    "name": "hackerearth",
+    "uri_check": "https://www.hackerearth.com/@{account}",
+    "e_code": 200,
+    "e_string": "| Developer Profile on HackerEarth",
+    "m_code": 200,
+    "m_string": "404 | HackerEarth",
+    "cat": "coding"
+  },
+  {
+    "name": "Hackster",
+    "uri_check": "https://www.hackster.io/{account}",
+    "e_code": 200,
+    "e_string": "data-hypernova-key=\"UserProfile\"",
+    "m_code": 404,
+    "m_string": "id=\"error\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Monkeytype",
+    "uri_check": "https://api.monkeytype.com/users/{account}/profile",
+    "uri_pretty": "https://monkeytype.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"message\":\"Profile retrieved\"",
+    "m_code": 404,
+    "m_string": "\"message\":\"User not found\"",
+    "cat": "coding"
+  },
+  {
+    "name": "NotABug",
+    "uri_check": "https://notabug.org/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user profile\"",
+    "m_code": 404,
+    "m_string": "alt=\"404\"",
+    "cat": "coding"
+  },
+  {
+    "name": "npm",
+    "uri_check": "https://www.npmjs.com/~{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "<h1>not found</h1>",
+    "cat": "coding"
+  },
+  {
+    "name": "Peerlist",
+    "uri_check": "https://peerlist.io/api/v1/users/profile/tldr?handle={account}",
+    "uri_pretty": "https://peerlist.io/{account}",
+    "e_code": 200,
+    "e_string": "\"tldr\":",
+    "m_code": 500,
+    "m_string": "\"message\":\"User Not found\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Sourceforge",
+    "uri_check": "https://sourceforge.net/rest/u/{account}/profile",
+    "uri_pretty": "https://sourceforge.net/u/{account}/profile",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "id=\"message-image-404\"",
+    "cat": "coding"
+  },
+  {
+    "name": "SPOJ",
+    "uri_check": "https://www.spoj.com/users/{account}/",
+    "e_code": 200,
+    "e_string": "<h3>Activity over the last year</h3>",
+    "m_code": 200,
+    "m_string": "<strong>Innopolis Open 2018</strong>",
+    "cat": "coding"
+  },
+  {
+    "name": "StackOverflow",
+    "uri_check": "https://api.stackexchange.com/2.3/users?order=desc&sort=name&inname={account}&site=stackoverflow",
+    "uri_pretty": "https://stackoverflow.com/users/filter?search={account}",
+    "e_code": 200,
+    "e_string": "\"items\":[{",
+    "m_code": 200,
+    "m_string": "\"items\":[]",
+    "cat": "coding"
+  },
+  {
+    "name": "Teamtreehouse",
+    "uri_check": "https://teamtreehouse.com/{account}",
+    "e_code": 200,
+    "e_string": "Member Since",
+    "m_code": 404,
+    "m_string": "Oops, Something went missing",
+    "cat": "coding"
+  },
+  {
+    "name": "Topcoder",
+    "uri_check": "https://api.topcoder.com/v5/members/{account}",
+    "uri_pretty": "https://profiles.topcoder.com/{account}",
+    "e_code": 200,
+    "e_string": "\"userId\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"Member with handle:",
+    "cat": "coding"
+  },
+  {
+    "name": "Wakatime",
+    "uri_check": "https://wakatime.com/api/v1/users/{account}",
+    "uri_pretty": "https://wakatime.com/@{account}",
+    "e_code": 200,
+    "e_string": "\"data\":",
+    "m_code": 404,
+    "m_string": "\"error\": \"Not found.\"",
+    "cat": "coding"
+  },
+  {
+    "name": "Zenn",
+    "uri_check": "https://zenn.dev/{account}",
+    "e_code": 200,
+    "e_string": "<div class=\"UserHeader_profileMain__6Itxi\">",
+    "m_code": 404,
+    "m_string": "<div class=\"ErrorContent_status__2Ykoq\">404</div>",
+    "cat": "coding"
+  },
+  {
+    "name": "247sports",
+    "uri_check": "https://247sports.com/User/{account}/",
+    "e_code": 200,
+    "e_string": "staff-header-container",
+    "m_code": 404,
+    "m_string": "<title>247Sports</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "35photo",
+    "uri_check": "https://35photo.pro/@{account}/",
+    "e_code": 200,
+    "e_string": "userNameBlock",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "hobby"
+  },
+  {
+    "name": "3dtoday",
+    "uri_check": "https://3dtoday.ru/blogs/{account}",
+    "e_code": 200,
+    "e_string": "class=\"header_user_name",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "hobby"
+  },
+  {
+    "name": "Alura",
+    "uri_check": "https://cursos.alura.com.br/user/{account}",
+    "e_code": 200,
+    "e_string": "Perfil de",
+    "m_code": 404,
+    "m_string": "\"error\":\"Not Found\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Ameblo",
+    "uri_check": "https://ameblo.jp/{account}",
+    "e_code": 200,
+    "e_string": "画像一覧",
+    "m_code": 404,
+    "m_string": "削除された可能性がございます。",
+    "cat": "blog"
+  },
+  {
+    "name": "appian Community",
+    "uri_check": "https://community.appian.com/members/{account}",
+    "e_code": 200,
+    "e_string": "class=\"avatar-container",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "tech"
+  },
+  {
+    "name": "Arduino (Forum)",
+    "uri_check": "https://forum.arduino.cc/u/{account}.json",
+    "uri_pretty": "https://forum.arduino.cc/u/{account}/summary",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error_type\":\"not_found\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Arduino (Project Hub)",
+    "uri_check": "https://projecthub.arduino.cc/{account}",
+    "e_code": 200,
+    "e_string": "\"userInfo\":{",
+    "m_code": 200,
+    "m_string": "\"userInfo\":null",
+    "cat": "tech"
+  },
+  {
+    "name": "Artbreeder",
+    "uri_check": "https://www.artbreeder.com/{account}",
+    "e_code": 200,
+    "e_string": "data-tutorial=\"profile-filter\"",
+    "m_code": 404,
+    "m_string": "error: {message:\"User not found\"",
+    "cat": "art"
+  },
+  {
+    "name": "au.ru",
+    "uri_check": "https://au.ru/user/{account}/",
+    "e_code": 200,
+    "e_string": "Лоты пользователя ",
+    "m_code": 404,
+    "m_string": "Пользователь не найден",
+    "cat": "misc"
+  },
+  {
+    "name": "bblog_ru",
+    "uri_check": "https://www.babyblog.ru/user/{account}",
+    "e_code": 200,
+    "e_string": ") — дневник на Babyblog.ru",
+    "m_code": 200,
+    "m_string": "БэбиБлог - беременность, календарь беременности, дневники",
+    "cat": "misc"
+  },
+  {
+    "name": "Bimpos",
+    "uri_check": "https://ask.bimpos.com/user/{account}",
+    "e_code": 200,
+    "e_string": "<title>User ",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "tech"
+  },
+  {
+    "name": "biolink",
+    "uri_check": "https://bio.link/{account}",
+    "e_code": 200,
+    "e_string": "profile:username",
+    "m_code": 404,
+    "m_string": "The page you’re looking for doesn’t exist",
+    "cat": "misc"
+  },
+  {
+    "name": "blogi.pl",
+    "uri_check": "https://www.blogi.pl/osoba,{account}.html",
+    "e_code": 200,
+    "e_string": "Informacje ogólne",
+    "m_code": 200,
+    "m_string": "Niepoprawny adres.",
+    "cat": "blog"
+  },
+  {
+    "name": "Blogspot",
+    "uri_check": "https://{account}.blogspot.com/?hl=en-US",
+    "e_code": 200,
+    "e_string": "_WidgetManager._Init",
+    "m_code": 404,
+    "m_string": ">Blog not found<",
+    "cat": "blog"
+  },
+  {
+    "name": "Bookcrossing",
+    "uri_check": "https://www.bookcrossing.com/mybookshelf/{account}",
+    "e_code": 200,
+    "e_string": "membersbycity/",
+    "m_code": 404,
+    "m_string": "BookCrossing - Not Found",
+    "cat": "hobby"
+  },
+  {
+    "name": "Booknode",
+    "uri_check": "https://booknode.com/profil/{account}",
+    "e_code": 200,
+    "e_string": "<title>Profil de",
+    "m_code": 404,
+    "m_string": "<title>Page non trouvée",
+    "cat": "hobby"
+  },
+  {
+    "name": "Booth",
+    "uri_check": "https://{account}.booth.pm/",
+    "e_code": 200,
+    "e_string": "- BOOTH</title>",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "shopping"
+  },
+  {
+    "name": "Brickset",
+    "uri_check": "https://brickset.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "Member since:</dt>",
+    "m_code": 200,
+    "m_string": "{name}</h1>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Bugcrowd",
+    "uri_check": "https://bugcrowd.com/profile-service/v1/profiles/{account}",
+    "uri_pretty": "https://bugcrowd.com/h/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Not Found\"",
+    "cat": "tech"
+  },
+  {
+    "name": "cafecito",
+    "uri_check": "https://cafecito.app/{account}",
+    "e_code": 200,
+    "e_string": " | Cafecito</title>",
+    "m_code": 404,
+    "m_string": "Es posible que el enlace que seleccionaste esté roto o que se haya eliminado la página",
+    "cat": "misc"
+  },
+  {
+    "name": "Calendy",
+    "uri_check": "https://calendly.com/api/booking/profiles/{account}",
+    "uri_pretty": "https://calendly.com/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"not found\"",
+    "cat": "misc"
+  },
+  {
+    "name": "Cameo",
+    "uri_check": "https://www.cameo.com/api/v2/users/{account}",
+    "uri_pretty": "https://www.cameo.com/{account}",
+    "e_code": 200,
+    "e_string": "\"_id\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"We could not find the user:",
+    "cat": "shopping"
+  },
+  {
+    "name": "Carbonmade",
+    "uri_check": "https://{account}.carbonmade.com/",
+    "e_code": 200,
+    "e_string": "<meta name=\"description\" content=\"",
+    "m_code": 404,
+    "m_string": ".carbonmade.com not found",
+    "cat": "business"
+  },
+  {
+    "name": "Career.habr",
+    "uri_check": "https://career.habr.com/{account}",
+    "e_code": 200,
+    "e_string": "— Хабр Карьера</title>",
+    "m_code": 404,
+    "m_string": "Ошибка 404",
+    "cat": "business"
+  },
+  {
+    "name": "carrd.co",
+    "uri_check": "https://{account}.carrd.co",
+    "e_code": 200,
+    "e_string": "( Made with Carrd )",
+    "m_code": 404,
+    "m_string": "Sorry, the requested page could not be found.",
+    "cat": "business"
+  },
+  {
+    "name": "CastingCallClub",
+    "uri_check": "https://www.castingcall.club/{account}",
+    "e_code": 200,
+    "e_string": "class=\"text-sm text-gray-500\">Joined",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "business"
+  },
+  {
+    "name": "championat",
+    "uri_check": "https://www.championat.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "Личный профил",
+    "m_code": 404,
+    "m_string": "Извините, запрашиваемая страница не найдена",
+    "cat": "news"
+  },
+  {
+    "name": "CHEEZburger",
+    "uri_check": "https://cheezburger.com/Editor/{account}",
+    "e_code": 200,
+    "e_string": "<title>Recent Posts from",
+    "m_code": 404,
+    "m_string": "<title>404 Not Found</title>",
+    "cat": "news"
+  },
+  {
+    "name": "Chocolatey",
+    "uri_check": "https://community.chocolatey.org/profiles/{account}",
+    "e_code": 200,
+    "e_string": "id =\"bioSection\"",
+    "m_code": 404,
+    "m_string": "id=\"error404Message\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Chomikuj.pl",
+    "uri_check": "https://chomikuj.pl/{account}/",
+    "e_code": 200,
+    "e_string": "Foldery",
+    "m_code": 404,
+    "m_string": "Chomik o takiej nazwie nie istnieje",
+    "cat": "misc"
+  },
+  {
+    "name": "Cloudflare",
+    "uri_check": "https://community.cloudflare.com/u/{account}/card.json",
+    "uri_pretty": "https://community.cloudflare.com/u/{account}",
+    "e_code": 200,
+    "e_string": "user_avatar",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found",
+    "cat": "tech"
+  },
+  {
+    "name": "cnet",
+    "uri_check": "https://www.cnet.com/profiles/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"author-header__stat-label\"",
+    "m_code": 404,
+    "m_string": "<title>Page Not Found - CNET",
+    "cat": "news"
+  },
+  {
+    "name": "Coda",
+    "uri_check": "https://coda.io/@{account}/",
+    "e_code": 200,
+    "e_string": "- Coda Profile</title>",
+    "m_code": 404,
+    "m_string": "<title>Coda | Page not found - Coda</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Commudle",
+    "uri_check": "https://json.commudle.com/api/v2/users?username={account}",
+    "uri_pretty": "https://www.commudle.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"status\":200",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "tech"
+  },
+  {
+    "name": "Community Adobe",
+    "uri_check": "https://community.adobe.com/t5/forums/searchpage/tab/user?q={account}",
+    "e_code": 200,
+    "e_string": "UserSearchItemContainer",
+    "m_code": 200,
+    "m_string": "No search results found.",
+    "cat": "tech"
+  },
+  {
+    "name": "coroflot",
+    "uri_check": "https://www.coroflot.com/{account}",
+    "e_code": 200,
+    "e_string": "portfolio",
+    "m_code": 404,
+    "m_string": "Looking for something?",
+    "cat": "art"
+  },
+  {
+    "name": "Crowdin",
+    "uri_check": "https://crowdin.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "id=\"profile-page\"",
+    "m_code": 404,
+    "m_string": "class=\"error-page\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "Cults3D",
+    "uri_check": "https://cults3d.com/en/users/{account}/creations",
+    "e_code": 200,
+    "e_string": "All the 3D models of",
+    "m_code": 404,
+    "m_string": "Oh dear, this page is not working!",
+    "cat": "hobby"
+  },
+  {
+    "name": "Daily Kos",
+    "uri_check": "https://www.dailykos.com/user/{account}",
+    "e_code": 200,
+    "e_string": "\"@type\":\"ProfilePage\"",
+    "m_code": 404,
+    "m_string": "Page not found! (404)",
+    "cat": "news"
+  },
+  {
+    "name": "darudar",
+    "uri_check": "https://darudar.org/users/{account}/",
+    "e_code": 200,
+    "e_string": ". Дарудар",
+    "m_code": 404,
+    "m_string": "404. Дару~дар: миру~мир!",
+    "cat": "misc"
+  },
+  {
+    "name": "depop",
+    "uri_check": "https://www.depop.com/{account}/",
+    "e_code": 200,
+    "e_string": "{\"name\":\"",
+    "m_code": 404,
+    "m_string": "Sorry, that page doesn't exist",
+    "cat": "shopping"
+  },
+  {
+    "name": "Designspriation",
+    "uri_check": "https://www.designspiration.com/{account}/",
+    "e_code": 200,
+    "e_string": "has discovered on Designspiration",
+    "m_code": 404,
+    "m_string": "Content Not Found",
+    "cat": "art"
+  },
+  {
+    "name": "DIBIZ",
+    "uri_check": "https://www.dibiz.com/{account}",
+    "e_code": 200,
+    "e_string": "Add to contacts</span>",
+    "m_code": 404,
+    "m_string": "An Error Has Occurred",
+    "cat": "business"
+  },
+  {
+    "name": "Discourse",
+    "uri_check": "https://meta.discourse.org/u/{account}/summary.json",
+    "uri_pretty": "https://meta.discourse.org/u/{account}",
+    "e_code": 200,
+    "e_string": "topics",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found.",
+    "cat": "misc"
+  },
+  {
+    "name": "discuss.elastic.co",
+    "uri_check": "https://discuss.elastic.co/u/{account}",
+    "e_code": 200,
+    "e_string": "<title>  Profile",
+    "m_code": 404,
+    "m_string": "Oops!",
+    "cat": "tech"
+  },
+  {
+    "name": "Dojoverse",
+    "uri_check": "https://dojoverse.com/members/{account}/",
+    "e_code": 200,
+    "e_string": "Joined",
+    "m_code": 404,
+    "m_string": "Looks like you got lost!.",
+    "cat": "hobby"
+  },
+  {
+    "name": "Donatty",
+    "uri_check": "https://api.donatty.com/users/find/{account}",
+    "uri_pretty": "https://donatty.com/{account}",
+    "e_code": 200,
+    "e_string": "\"response\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"internal error\"",
+    "cat": "business"
+  },
+  {
+    "name": "dot.cards",
+    "uri_check": "https://dot.cards/{account}",
+    "e_code": 200,
+    "e_string": "\"user_id\":\"",
+    "m_code": 200,
+    "m_string": "\"status\":\"username_not_found",
+    "cat": "business"
+  },
+  {
+    "name": "Dribbble",
+    "uri_check": "https://dribbble.com/{account}",
+    "e_code": 200,
+    "e_string": " | Dribbble",
+    "m_code": 404,
+    "m_string": "(404)</title>",
+    "cat": "art"
+  },
+  {
+    "name": "Droners",
+    "uri_check": "https://droners.io/accounts/{account}/",
+    "e_code": 200,
+    "e_string": "- Professional Drone Pilot",
+    "m_code": 302,
+    "m_string": "(404)</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Duolingo",
+    "uri_check": "https://www.duolingo.com/2017-06-30/users?username={account}&_=1628308619574",
+    "uri_pretty": "https://www.duolingo.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "joinedClassroomIds",
+    "m_code": 200,
+    "m_string": "\"users\" : []",
+    "cat": "hobby"
+  },
+  {
+    "name": "eBay",
+    "uri_check": "https://www.ebay.com/usr/{account}?_tab=about",
+    "e_code": 200,
+    "e_string": "\"text\":\" followers\"",
+    "m_code": 200,
+    "m_string": "Sorry, this store was not found.",
+    "cat": "shopping"
+  },
+  {
+    "name": "ebay_stores",
+    "uri_check": "https://www.ebay.com/str/{account}",
+    "e_code": 200,
+    "e_string": "| eBay Stores</title>",
+    "m_code": 410,
+    "m_string": "Sorry, this store was not found.",
+    "cat": "shopping"
+  },
+  {
+    "name": "Etsy",
+    "uri_check": "https://www.etsy.com/people/{account}",
+    "e_code": 200,
+    "e_string": " favorite items - Etsy</title>",
+    "m_code": 404,
+    "m_string": "Sorry, the member you are looking for does not exist",
+    "cat": "shopping"
+  },
+  {
+    "name": "Evolution CMS",
+    "uri_check": "https://community.evocms.ru/users/?search={account}",
+    "e_code": 200,
+    "e_string": "id=\"user-search\"",
+    "m_code": 200,
+    "m_string": "",
+    "cat": "tech"
+  },
+  {
+    "name": "Figma",
+    "uri_check": "https://www.figma.com/api/profile/handle/{account}",
+    "uri_pretty": "https://www.figma.com/@{account}",
+    "e_code": 200,
+    "e_string": "\"status\":200",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "tech"
+  },
+  {
+    "name": "Filmweb",
+    "uri_check": "https://www.filmweb.pl/api/v1/users/{account}/id",
+    "uri_pretty": "https://www.filmweb.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "\"userId\":",
+    "m_code": 204,
+    "m_string": "",
+    "cat": "hobby"
+  },
+  {
+    "name": "fine_art_america",
+    "uri_check": "https://fineartamerica.com/profiles/{account}",
+    "e_code": 200,
+    "e_string": "Shop for artwork by",
+    "m_code": 301,
+    "m_string": "Browse through millions of independent artists in our extensive",
+    "cat": "shopping"
+  },
+  {
+    "name": "Flightradar24",
+    "uri_check": "https://my.flightradar24.com/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"profile-card\" data-profile-user=",
+    "m_code": 404,
+    "m_string": "class=\"main page-not-found-main",
+    "cat": "misc"
+  },
+  {
+    "name": "Flipboard",
+    "uri_check": "https://flipboard.com/@{account}",
+    "e_code": 200,
+    "e_string": ") on Flipboard",
+    "m_code": 404,
+    "m_string": "<title></title>",
+    "cat": "tech"
+  },
+  {
+    "name": "Freelance.RU",
+    "uri_check": "https://freelance.ru/{account}",
+    "e_code": 200,
+    "e_string": "class=\" user-top-container user-portfolio\"",
+    "m_code": 404,
+    "m_string": "class=\"msg_error alert alert-danger\"",
+    "cat": "business"
+  },
+  {
+    "name": "Freelancer",
+    "uri_check": "https://www.freelancer.com/api/users/0.1/users?usernames%5B%5D={account}&compact=true",
+    "uri_pretty": "https://www.freelancer.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"users\":{\"",
+    "m_code": 200,
+    "m_string": "\"users\":{}",
+    "cat": "business"
+  },
+  {
+    "name": "grandprof",
+    "uri_check": "https://grandprof.org/communaute/{account}",
+    "e_code": 200,
+    "e_string": "s Profile",
+    "m_code": 404,
+    "m_string": "Mauvaise pioche",
+    "cat": "misc"
+  },
+  {
+    "name": "Greasy Fork",
+    "uri_check": "https://greasyfork.org/en/users?q={account}",
+    "e_code": 200,
+    "e_string": "class=\"user-list\"",
+    "m_code": 200,
+    "m_string": "<p>No users!</p>",
+    "cat": "tech"
+  },
+  {
+    "name": "gumroad",
+    "uri_check": "https://{account}.gumroad.com/",
+    "e_code": 200,
+    "e_string": "s profile picture",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "shopping"
+  },
+  {
+    "name": "Hackaday.io",
+    "uri_check": "https://hackaday.io/{account}",
+    "e_code": 200,
+    "e_string": "class=\"following-container \"",
+    "m_code": 404,
+    "m_string": "class=\"error-nav\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "HackAdvisor",
+    "uri_check": "https://hackadvisor.io/api/v2/profile/{account}/",
+    "uri_pretty": "https://hackadvisor.io/hacker/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "{\"detail\":\"Username not found\"}",
+    "cat": "tech"
+  },
+  {
+    "name": "Hackernoon",
+    "uri_check": "https://hackernoon.com/_next/data/foL6JC7ro2FEEMD-gMKgQ/u/{account}.json",
+    "uri_pretty": "https://hackernoon.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"profile\"",
+    "m_code": 200,
+    "m_string": "__N_REDIRECT",
+    "cat": "tech"
+  },
+  {
+    "name": "HackerRank",
+    "uri_check": "https://www.hackerrank.com/rest/contests/master/hackers/{account}/profile",
+    "uri_pretty": "https://www.hackerrank.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"model\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"Not Found\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Heylink",
+    "uri_check": "https://heylink.me/{account}/",
+    "e_code": 200,
+    "e_string": "HeyLink.me |",
+    "m_code": 404,
+    "m_string": "We can't find the page that you're looking for :(",
+    "cat": "misc"
+  },
+  {
+    "name": "HiHello",
+    "uri_check": "https://www.hihello.com/author/{account}",
+    "e_code": 200,
+    "e_string": "\"mainEntity\": {",
+    "m_code": 404,
+    "m_string": "class=\"utility-page-wrap-404\"",
+    "cat": "business"
+  },
+  {
+    "name": "Home Design 3D",
+    "uri_check": "https://www.homedesign3d.net/user/{account}",
+    "e_code": 200,
+    "e_string": "id=\"user_content\"",
+    "m_code": 302,
+    "m_string": "<title>Community</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Houzz",
+    "uri_check": "https://www.houzz.com/user/{account}",
+    "e_code": 200,
+    "e_string": "Followers",
+    "m_code": 404,
+    "m_string": "Page Not Found",
+    "cat": "hobby"
+  },
+  {
+    "name": "HubPages",
+    "uri_check": "https://hubpages.com/@{account}",
+    "e_code": 200,
+    "e_string": "name\">Followers",
+    "m_code": 404,
+    "m_string": "Sorry, that user does not exist",
+    "cat": "blog"
+  },
+  {
+    "name": "HudsonRock",
+    "uri_check": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-username?username={account}",
+    "e_code": 200,
+    "e_string": "This username is associated with a computer that was infected by an info-stealer",
+    "m_code": 200,
+    "m_string": "This username is not associated with a computer infected by an info-stealer",
+    "cat": "tech"
+  },
+  {
+    "name": "IFTTT",
+    "uri_check": "https://ifttt.com/p/{account}",
+    "e_code": 200,
+    "e_string": "Joined",
+    "m_code": 404,
+    "m_string": "The requested page or file does not exist",
+    "cat": "misc"
+  },
+  {
+    "name": "ifunny",
+    "uri_check": "https://ifunny.co/user/{account}",
+    "e_code": 200,
+    "e_string": "subscribers",
+    "m_code": 404,
+    "m_string": "404 - page not found",
+    "cat": "misc"
+  },
+  {
+    "name": "Immunefi",
+    "uri_check": "https://immunefi.com/profile/{account}/",
+    "e_code": 200,
+    "e_string": "content=\"profile\"",
+    "m_code": 404,
+    "m_string": "id=\"__next_error__\"",
+    "cat": "tech"
+  },
+  {
+    "name": "inaturalist",
+    "uri_check": "https://api.inaturalist.org/v1/users/{account}",
+    "uri_pretty": "https://inaturalist.nz/people/{account}",
+    "e_code": 200,
+    "e_string": "\"results\":[{",
+    "m_code": 404,
+    "m_string": "\"status\":404",
+    "cat": "hobby"
+  },
+  {
+    "name": "Independent academia",
+    "uri_check": "https://independent.academia.edu/{account}",
+    "e_code": 200,
+    "e_string": "- Academia.edu",
+    "m_code": 404,
+    "m_string": "Academia.edu",
+    "cat": "hobby"
+  },
+  {
+    "name": "Instructables",
+    "uri_check": "https://www.instructables.com/json-api/showAuthorExists?screenName={account}",
+    "uri_pretty": "https://www.instructables.com/member/{account}/",
+    "e_code": 200,
+    "e_string": "\"exists\": true",
+    "m_code": 404,
+    "m_string": "\"error\": \"Sorry, we couldn't find that one!\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "Internet Archive User Contribution Search",
+    "uri_check": "https://archive.org/advancedsearch.php?q=creator:{account}&output=json",
+    "uri_pretty": "https://archive.org/search.php?query=creator:{account}",
+    "e_code": 200,
+    "e_string": "backup_location",
+    "m_code": 200,
+    "m_string": "numFound\":0",
+    "cat": "misc"
+  },
+  {
+    "name": "Internet Archive Username Mentions",
+    "uri_check": "https://archive.org/advancedsearch.php?q={account}&output=json",
+    "uri_pretty": "https://archive.org/search.php?query={account}",
+    "e_code": 200,
+    "e_string": "backup_location",
+    "m_code": 200,
+    "m_string": "numFound\":0",
+    "cat": "misc"
+  },
+  {
+    "name": "Intigriti",
+    "uri_check": "https://app.intigriti.com/api/user/public/profile/{account}",
+    "uri_pretty": "https://app.intigriti.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"userName\":",
+    "m_code": 404,
+    "m_string": "class=\"error-page-container\"",
+    "cat": "tech"
+  },
+  {
+    "name": "jeja.pl",
+    "uri_check": "https://www.jeja.pl/user,{account}",
+    "e_code": 200,
+    "e_string": "Profil użytkownika",
+    "m_code": 200,
+    "m_string": "Niepoprawny login",
+    "cat": "misc"
+  },
+  {
+    "name": "Joe Monster",
+    "uri_check": "https://joemonster.org/bojownik/{account}",
+    "e_code": 200,
+    "e_string": "jest prywatny",
+    "m_code": 200,
+    "m_string": "Nie wiem jak ci to powiedzieć",
+    "cat": "misc"
+  },
+  {
+    "name": "Kickstarter",
+    "uri_check": "https://www.kickstarter.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "projects",
+    "m_code": 404,
+    "m_string": "Oops, Something went missing",
+    "cat": "shopping"
+  },
+  {
+    "name": "LeakIX",
+    "uri_check": "https://leakix.net/u/{account}",
+    "e_code": 200,
+    "e_string": ">Joined ",
+    "m_code": 500,
+    "m_string": "<title>LeakIX - Server error</title>",
+    "cat": "tech"
+  },
+  {
+    "name": "LibraryThing",
+    "uri_check": "https://www.librarything.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "<dt>Joined</dt>",
+    "m_code": 200,
+    "m_string": "Error: This user doesn't exist",
+    "cat": "hobby"
+  },
+  {
+    "name": "linux.org.ru",
+    "uri_check": "https://www.linux.org.ru/people/{account}/profile",
+    "e_code": 200,
+    "e_string": "Дата регистрации",
+    "m_code": 404,
+    "m_string": "Пользователя не существует",
+    "cat": "tech"
+  },
+  {
+    "name": "Livejournal",
+    "uri_check": "https://{account}.livejournal.com",
+    "e_code": 200,
+    "e_string": "<link rel=\"canonical\" href=\"",
+    "m_code": 404,
+    "m_string": "<title>Unknown Journal",
+    "cat": "blog"
+  },
+  {
+    "name": "livemaster.ru",
+    "uri_check": "https://www.livemaster.ru/{account}",
+    "e_code": 200,
+    "e_string": "<title>Магазин мастера",
+    "m_code": 404,
+    "m_string": "<title>Вы попали на несуществующую страницу",
+    "cat": "shopping"
+  },
+  {
+    "name": "lobste.rs",
+    "uri_check": "https://lobste.rs/u/{account}",
+    "e_code": 200,
+    "e_string": "Joined",
+    "m_code": 404,
+    "m_string": "The resource you requested was not found, or the story has been deleted.",
+    "cat": "tech"
+  },
+  {
+    "name": "Magnific",
+    "uri_check": "https://www.magnific.com/app/api/community/creator-info-by-name?creator_name={account}&lang=en_US",
+    "uri_pretty": "https://www.magnific.com/app/creator/{account}",
+    "e_code": 200,
+    "e_string": "\"creator\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"Creator not found\"",
+    "cat": "art"
+  },
+  {
+    "name": "Malpedia Actors",
+    "uri_check": "https://malpedia.caad.fkie.fraunhofer.de/actor/{account}",
+    "e_code": 200,
+    "e_string": "href=\"/actors\"",
+    "m_code": 404,
+    "m_string": "Page not Found.",
+    "cat": "tech"
+  },
+  {
+    "name": "Martech",
+    "uri_check": "https://martech.org/author/{account}/",
+    "e_code": 200,
+    "e_string": "twitter:site",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "business"
+  },
+  {
+    "name": "Medium",
+    "uri_check": "https://medium.com/@{account}/about",
+    "e_code": 200,
+    "e_string": "Medium member since",
+    "m_code": 404,
+    "m_string": "Out of nothing, something",
+    "cat": "news"
+  },
+  {
+    "name": "metacritic",
+    "uri_check": "https://www.metacritic.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "data-testid=\"profile-name\">",
+    "m_code": 404,
+    "m_string": "re looking for. Sorry about that.</p>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Microsoft Learn",
+    "uri_check": "https://learn.microsoft.com/api/profiles/{account}",
+    "uri_pretty": "https://learn.microsoft.com/en-us/users/{account}/",
+    "e_code": 200,
+    "e_string": "\"userId\":",
+    "m_code": 404,
+    "m_string": "",
+    "cat": "tech"
+  },
+  {
+    "name": "MODX.im",
+    "uri_check": "https://modx.evo.im/profile/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"profile\"",
+    "m_code": 404,
+    "m_string": "class=\"content-error\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Moto Trip",
+    "uri_check": "https://moto-trip.com/profil/{account}",
+    "e_code": 200,
+    "e_string": "<h1 class=\"h2\">Profil de ",
+    "m_code": 404,
+    "m_string": "<h1>Page introuvable</h1>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Muck Rack",
+    "uri_check": "https://muckrack.com/{account}",
+    "e_code": 200,
+    "e_string": "on Muck Rack",
+    "m_code": 404,
+    "m_string": "Oh no! Page not found.",
+    "cat": "news"
+  },
+  {
+    "name": "MyBuilder",
+    "uri_check": "https://www.mybuilder.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"legalName\":",
+    "m_code": 404,
+    "m_string": "Sorry, we can't find that page.",
+    "cat": "business"
+  },
+  {
+    "name": "MyNickname",
+    "uri_check": "https://mynickname.com/en/search?q={account}",
+    "e_code": 200,
+    "e_string": "nickname found:</h2>",
+    "m_code": 200,
+    "m_string": "<h2>Nickname not found. Try searching for similar nicknames.</h2>",
+    "cat": "misc"
+  },
+  {
+    "name": "myWishBoard",
+    "uri_check": "https://mywishboard.com/@{account}",
+    "e_code": 200,
+    "e_string": "user.profile\\\",\\\"login\\\":",
+    "m_code": 404,
+    "m_string": "User not found</span>",
+    "cat": "shopping"
+  },
+  {
+    "name": "nairaland",
+    "uri_check": "https://www.nairaland.com/{account}",
+    "e_code": 200,
+    "e_string": "s Profile",
+    "m_code": 301,
+    "m_string": "404: Page Not Found",
+    "cat": "news"
+  },
+  {
+    "name": "oglaszamy24h.pl",
+    "uri_check": "https://oglaszamy24h.pl/profil,{account}",
+    "e_code": 200,
+    "e_string": "Profil użytkownika:",
+    "m_code": 404,
+    "m_string": "Nieprawidłowy link, w bazie danych nie istnieje użytkownik o podanym loginie",
+    "cat": "shopping"
+  },
+  {
+    "name": "okidoki",
+    "uri_check": "https://m.okidoki.ee/ru/users/{account}/",
+    "e_code": 200,
+    "e_string": "Пользователь",
+    "m_code": 404,
+    "m_string": "Страница не найдена",
+    "cat": "misc"
+  },
+  {
+    "name": "OpenSource",
+    "uri_check": "https://opensource.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"contentID\":",
+    "m_code": 404,
+    "m_string": "\"errorCode\": \"404\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Oper.ru",
+    "uri_check": "https://oper.ru/visitors/info.php?t={account}",
+    "e_code": 200,
+    "e_string": "Информация о пользователе",
+    "m_code": 200,
+    "m_string": "Нет такого пользователя",
+    "cat": "tech"
+  },
+  {
+    "name": "Pastebin",
+    "uri_check": "https://pastebin.com/u/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-view\"",
+    "m_code": 404,
+    "m_string": "Not Found (#404)",
+    "cat": "tech"
+  },
+  {
+    "name": "patch",
+    "uri_check": "https://patch.com/users/{account}",
+    "e_code": 200,
+    "e_string": "<title>Patch User Profile",
+    "m_code": 404,
+    "m_string": "<title>Page not found</title>",
+    "cat": "news"
+  },
+  {
+    "name": "PCPartPicker",
+    "uri_check": "https://pcpartpicker.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"active\"",
+    "m_code": 404,
+    "m_string": "The page you requested could not be found.",
+    "cat": "tech"
+  },
+  {
+    "name": "Pewex",
+    "uri_check": "https://retro.pewex.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Zamieszcza eksponaty od:",
+    "m_code": 200,
+    "m_string": "Nie znaleziono użytkownika o podanym loginie.",
+    "cat": "misc"
+  },
+  {
+    "name": "Picsart",
+    "uri_check": "https://api.picsart.com/users/show/{account}.json",
+    "uri_pretty": "https://picsart.com/u/{account}",
+    "e_code": 200,
+    "e_string": "\"status\":\"success\"",
+    "m_code": 200,
+    "m_string": "\"status\":\"error\"",
+    "cat": "art"
+  },
+  {
+    "name": "Piekielni",
+    "uri_check": "https://piekielni.pl/user/{account}",
+    "e_code": 200,
+    "e_string": "Zamieszcza historie od:",
+    "m_code": 200,
+    "m_string": "Nie znaleziono użytkownika o podanym loginie.",
+    "cat": "misc"
+  },
+  {
+    "name": "PinkBike",
+    "uri_check": "https://www.pinkbike.com/u/{account}/",
+    "e_code": 200,
+    "e_string": "on Pinkbike</title>",
+    "m_code": 404,
+    "m_string": "I couldn't find the page you were looking for",
+    "cat": "hobby"
+  },
+  {
+    "name": "Planoly",
+    "uri_check": "https://planoly.store/{account}",
+    "e_code": 200,
+    "e_string": "\"creatorLink\":{",
+    "m_code": 404,
+    "m_string": "\"statusCode\":404",
+    "cat": "misc"
+  },
+  {
+    "name": "Poe.com",
+    "uri_check": "https://poe.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "\"__isNode\":\"PoeUser\"",
+    "m_code": 200,
+    "m_string": "\"user\":null",
+    "cat": "tech"
+  },
+  {
+    "name": "Poll Everywhere",
+    "uri_check": "https://pollev.com/proxy/api/users/{account}",
+    "uri_pretty": "https://pollev.com/{account}",
+    "e_code": 200,
+    "e_string": "name",
+    "m_code": 404,
+    "m_string": "ResourceNotFound",
+    "cat": "tech"
+  },
+  {
+    "name": "popl",
+    "uri_check": "https://poplme.co/{account}",
+    "e_code": 200,
+    "e_string": "MuiTypography-root MuiTypography-body1 css-kj7pvm",
+    "m_code": 200,
+    "m_string": "Profile not found",
+    "cat": "business"
+  },
+  {
+    "name": "Poshmark",
+    "uri_check": "https://poshmark.com/closet/{account}",
+    "e_code": 200,
+    "e_string": " is using Poshmark to sell items from their closet.",
+    "m_code": 404,
+    "m_string": "Page not found - Poshmark",
+    "cat": "shopping"
+  },
+  {
+    "name": "Privacy Guides",
+    "uri_check": "https://discuss.privacyguides.net/u/{account}.json",
+    "uri_pretty": "https://discuss.privacyguides.net/u/{account}/summary",
+    "e_code": 200,
+    "e_string": "\"user_badges\":",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found.",
+    "cat": "tech"
+  },
+  {
+    "name": "Producthunt",
+    "uri_check": "https://www.producthunt.com/@{account}",
+    "e_code": 200,
+    "e_string": "s profile on Product Hunt",
+    "m_code": 404,
+    "m_string": "Product Hunt - All newest Products",
+    "cat": "business"
+  },
+  {
+    "name": "Prose",
+    "uri_check": "https://prose.astral.camp/{account}/",
+    "e_code": 200,
+    "e_string": "blog-title",
+    "m_code": 404,
+    "m_string": "Are you sure it was ever here?",
+    "cat": "blog"
+  },
+  {
+    "name": "prv.pl",
+    "uri_check": "https://www.prv.pl/osoba/{account}",
+    "e_code": 200,
+    "e_string": "LOGIN",
+    "m_code": 200,
+    "m_string": "Użytkownik nie istnieje.",
+    "cat": "tech"
+  },
+  {
+    "name": "Quizlet",
+    "uri_check": "https://quizlet.com/webapi/3.2/users/check-username?username={account}",
+    "uri_pretty": "https://quizlet.com/user/{account}/sets",
+    "e_code": 200,
+    "e_string": "\"identifier\":\"username_is_taken\"",
+    "m_code": 200,
+    "m_string": "\"success\":true",
+    "cat": "hobby"
+  },
+  {
+    "name": "Rant.li",
+    "uri_check": "https://rant.li/{account}/",
+    "e_code": 200,
+    "e_string": "blog-title",
+    "m_code": 404,
+    "m_string": "Are you sure it was ever here?",
+    "cat": "blog"
+  },
+  {
+    "name": "Rarible",
+    "uri_check": "https://rarible.com/marketplace/api/v4/urls/{account}",
+    "uri_pretty": "https://rarible.com/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"success\":false",
+    "cat": "tech"
+  },
+  {
+    "name": "redbubble",
+    "uri_check": "https://www.redbubble.com/people/{account}/shop",
+    "e_code": 200,
+    "e_string": "Shop | Redbubble",
+    "m_code": 404,
+    "m_string": "This is a lost cause.",
+    "cat": "shopping"
+  },
+  {
+    "name": "Refsheet",
+    "uri_check": "https://refsheet.net/{account}",
+    "e_code": 200,
+    "e_string": "og:title",
+    "m_code": 404,
+    "m_string": "That's unfortunate. Where did it go?",
+    "cat": "hobby"
+  },
+  {
+    "name": "Researchgate",
+    "uri_check": "https://www.researchgate.net/profile/{account}",
+    "e_code": 200,
+    "e_string": " | ",
+    "m_code": 301,
+    "m_string": "20+ million researchers on ResearchGate",
+    "cat": "hobby"
+  },
+  {
+    "name": "risk.ru",
+    "uri_check": "https://risk.ru/people/{account}",
+    "e_code": 200,
+    "e_string": "— Люди — Risk.ru",
+    "m_code": 404,
+    "m_string": "404 — Risk.ru",
+    "cat": "hobby"
+  },
+  {
+    "name": "ru_123rf",
+    "uri_check": "https://ru.123rf.com/profile_{account}",
+    "e_code": 200,
+    "e_string": "userID",
+    "m_code": 302,
+    "m_string": "<title>Фотобанк 123RF - Стоковые Фото, Векторы, Видеоролики. Подписка на Фото. Royalty Free контент<",
+    "cat": "hobby"
+  },
+  {
+    "name": "RuneScape",
+    "uri_check": "https://apps.runescape.com/runemetrics/profile/profile?user={account}",
+    "uri_pretty": "https://apps.runescape.com/runemetrics/app/overview/player/{account}",
+    "e_code": 200,
+    "e_string": "\"name\":",
+    "m_code": 200,
+    "m_string": "\"error\":\"NO_PROFILE\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "RuTracker.org",
+    "uri_check": "https://rutracker.org/forum/profile.php?mode=viewprofile&u={account}",
+    "e_code": 200,
+    "e_string": "Профиль пользователя",
+    "m_code": 200,
+    "m_string": "Пользователь не найден",
+    "cat": "misc"
+  },
+  {
+    "name": "ruVoIP.net",
+    "uri_check": "https://ruvoip.net/members/{account}/",
+    "e_code": 200,
+    "e_string": "id=\"user-xprofile\"",
+    "m_code": 200,
+    "m_string": "Error 404 - Not Found",
+    "cat": "tech"
+  },
+  {
+    "name": "Salon24",
+    "uri_check": "https://www.salon24.pl/u/{account}/",
+    "e_code": 200,
+    "e_string": "<span>Obserwujących</span>",
+    "m_code": 301,
+    "m_string": "<title>Salon24 - Blogi, wiadomości, opinie i komentarze",
+    "cat": "blog"
+  },
+  {
+    "name": "Scammer.info",
+    "uri_check": "https://scammer.info/u/{account}.json",
+    "uri_pretty": "https://scammer.info/u/{account}",
+    "e_code": 200,
+    "e_string": "avatar_template",
+    "m_code": 404,
+    "m_string": "The requested URL or resource could not be found",
+    "cat": "misc"
+  },
+  {
+    "name": "Scribd (Document)",
+    "uri_check": "https://www.scribd.com/search/query?query={account}&verbatim=true",
+    "uri_pretty": "https://www.scribd.com/search?query={account}&verbatim=true",
+    "e_code": 200,
+    "e_string": "\"compilationId\":\"",
+    "m_code": 200,
+    "m_string": "\"compilationId\":null",
+    "cat": "hobby"
+  },
+  {
+    "name": "Searchengines",
+    "uri_check": "https://searchengines.guru/ru/search?keyword=&author={account}&sortByDate=true",
+    "e_code": 200,
+    "e_string": "class=\"search-result__item\"",
+    "m_code": 200,
+    "m_string": "class=\"nothing-found\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "shopify",
+    "uri_check": "https://{account}.myshopify.com",
+    "e_code": 200,
+    "e_string": "home",
+    "m_code": 404,
+    "m_string": "Sorry, this shop is currently unavailable.",
+    "cat": "shopping"
+  },
+  {
+    "name": "skeb",
+    "uri_check": "https://skeb.jp/@{account}",
+    "e_code": 200,
+    "e_string": ") | Skeb",
+    "m_code": 503,
+    "m_string": "Skeb - Request Box",
+    "cat": "art"
+  },
+  {
+    "name": "Slant",
+    "uri_check": "https://www.slant.co/users/{account}?format=jsonp&callback=jsonLoaded",
+    "uri_pretty": "https://www.slant.co/users/{account}",
+    "e_code": 200,
+    "e_string": "\"uuid\":",
+    "m_code": 404,
+    "m_string": "\"error\":404",
+    "cat": "shopping"
+  },
+  {
+    "name": "sofurry",
+    "uri_check": "https://{account}.sofurry.com",
+    "e_code": 200,
+    "e_string": "'s Profile | SoFurry",
+    "m_code": 404,
+    "m_string": "SoFurry - Error | SoFurry",
+    "cat": "art"
+  },
+  {
+    "name": "Soup",
+    "uri_check": "https://www.soup.io/author/{account}",
+    "e_code": 200,
+    "e_string": "Author at Soup.io",
+    "m_code": 301,
+    "m_string": "Soup.io - News, Sports, Entertainment, TV, Tech, Gaming",
+    "cat": "blog"
+  },
+  {
+    "name": "StackShare",
+    "uri_check": "https://stackshare.io/{account}",
+    "e_code": 200,
+    "e_string": "\\\"userProfile\\\":",
+    "m_code": 200,
+    "m_string": "\\\"content\\\":\\\"The requested page could not be found.\\\"",
+    "cat": "tech"
+  },
+  {
+    "name": "Statuspage",
+    "uri_check": "https://{account}.statuspage.io/api/v2/status.json",
+    "uri_pretty": "https://{account}.statuspage.io/",
+    "e_code": 200,
+    "e_string": "updated_at",
+    "m_code": 302,
+    "m_string": "<html><body>You are being <a href=\"https://www.statuspage.io\">redirected</a>.</body></html>",
+    "cat": "tech"
+  },
+  {
+    "name": "steller",
+    "uri_check": "https://steller.co/{account}",
+    "e_code": 200,
+    "e_string": " on Steller</title>",
+    "m_code": 404,
+    "m_string": "<title></title>",
+    "cat": "shopping"
+  },
+  {
+    "name": "StoryCorps",
+    "uri_check": "https://archive.storycorps.org/user/{account}/",
+    "e_code": 200,
+    "e_string": "archive author",
+    "m_code": 404,
+    "m_string": "We're sorry, but the page",
+    "cat": "blog"
+  },
+  {
+    "name": "Suzuri",
+    "uri_check": "https://suzuri.jp/{account}",
+    "e_code": 200,
+    "e_string": "Items",
+    "m_code": 404,
+    "m_string": "Push Space-key",
+    "cat": "business"
+  },
+  {
+    "name": "tabletoptournament",
+    "uri_check": "https://www.tabletoptournaments.net/eu/player/{account}",
+    "e_code": 200,
+    "e_string": "- Player Profile | T³ - TableTop Tournaments",
+    "m_code": 200,
+    "m_string": "No player with the nickname",
+    "cat": "misc"
+  },
+  {
+    "name": "Tanuki.pl",
+    "uri_check": "https://tanuki.pl/profil/{account}",
+    "e_code": 200,
+    "e_string": "Dołączył",
+    "m_code": 404,
+    "m_string": "Nie ma takiego użytkownika",
+    "cat": "hobby"
+  },
+  {
+    "name": "TAPiTAG",
+    "uri_check": "https://account.tapitag.co/tapitag/api/v1/{account}",
+    "uri_pretty": "https://account.tapitag.co/{account}",
+    "e_code": 200,
+    "e_string": "User details are Showing",
+    "m_code": 200,
+    "m_string": "The rf number is not valid",
+    "cat": "business"
+  },
+  {
+    "name": "Tappy",
+    "uri_check": "https://api.tappy.tech/api/profile/username/{account}",
+    "uri_pretty": "https://www.tappy.tech/{account}",
+    "e_code": 200,
+    "e_string": "user_id",
+    "m_code": 200,
+    "m_string": "Profile of username Not Found",
+    "cat": "business"
+  },
+  {
+    "name": "taskrabbit",
+    "uri_check": "https://www.taskrabbit.com/profile/{account}/about",
+    "e_code": 200,
+    "e_string": "’s Profile",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "business"
+  },
+  {
+    "name": "Teespring",
+    "uri_check": "https://commerce.teespring.com/v1/stores?slug={account}",
+    "uri_pretty": "https://{account}.creator-spring.com",
+    "e_code": 200,
+    "e_string": "sellerToken",
+    "m_code": 404,
+    "m_string": "{\"errors\":{\"store\":[\"not found\"]}}",
+    "cat": "business"
+  },
+  {
+    "name": "Teknik",
+    "uri_check": "https://user.teknik.io/{account}",
+    "e_code": 200,
+    "e_string": "Public Key",
+    "m_code": 200,
+    "m_string": "The user does not exist",
+    "cat": "tech"
+  },
+  {
+    "name": "Teletype",
+    "uri_check": "https://teletype.in/@{account}",
+    "e_code": 200,
+    "e_string": "class=\"layout__content m_main blog\"",
+    "m_code": 404,
+    "m_string": "class=\"error\"",
+    "cat": "blog"
+  },
+  {
+    "name": "theguardian",
+    "uri_check": "https://www.theguardian.com/profile/{account}",
+    "e_code": 200,
+    "e_string": "content=\"&#x3C;p&#x3E;",
+    "m_code": 404,
+    "m_string": "<title>Page Not Found | The Guardian</title>",
+    "cat": "news"
+  },
+  {
+    "name": "themeforest",
+    "uri_check": "https://themeforest.net/user/{account}",
+    "e_code": 200,
+    "e_string": "s profile on ThemeForest",
+    "m_code": 301,
+    "m_string": "Page Not Found | ThemeForest",
+    "cat": "art"
+  },
+  {
+    "name": "Thetattooforum",
+    "uri_check": "https://www.thetattooforum.com/members/{account}/",
+    "e_code": 200,
+    "e_string": "Insert This Gallery",
+    "m_code": 500,
+    "m_string": "We’re sorry",
+    "cat": "art"
+  },
+  {
+    "name": "thoughts",
+    "uri_check": "https://thoughts.com/members/{account}/",
+    "e_code": 200,
+    "e_string": "<span class=\"activity",
+    "m_code": 404,
+    "m_string": "<title>Page not found",
+    "cat": "hobby"
+  },
+  {
+    "name": "toyhou.se",
+    "uri_check": "https://toyhou.se/{account}",
+    "e_code": 200,
+    "e_string": "display-user",
+    "m_code": 404,
+    "m_string": "We can't find that page!",
+    "cat": "hobby"
+  },
+  {
+    "name": "TryHackMe",
+    "uri_check": "https://tryhackme.com/api/user/exist/{account}",
+    "uri_pretty": "https://tryhackme.com/r/p/{account}",
+    "e_code": 200,
+    "e_string": "\"success\":true",
+    "m_code": 200,
+    "m_string": "\"success\":false",
+    "cat": "tech"
+  },
+  {
+    "name": "Udemy",
+    "uri_check": "https://www.udemy.com/user/{account}/",
+    "e_code": 200,
+    "e_string": "| Udemy</title>",
+    "m_code": 301,
+    "m_string": "<title>Online Courses - Learn Anything, On Your Schedule | Udemy</title>",
+    "cat": "tech"
+  },
+  {
+    "name": "UEF CONNECT",
+    "uri_check": "https://uefconnect.uef.fi/en/{account}/",
+    "e_code": 200,
+    "e_string": "profile-page-header__info",
+    "m_code": 404,
+    "m_string": "<title>Page not found - UEFConnect</title>",
+    "cat": "business"
+  },
+  {
+    "name": "Ultimate Guitar",
+    "uri_check": "https://www.ultimate-guitar.com/u/{account}",
+    "e_code": 200,
+    "e_string": " | Ultimate-Guitar.Com</title>",
+    "m_code": 410,
+    "m_string": "Oops! We couldn't find that page.",
+    "cat": "hobby"
+  },
+  {
+    "name": "Uwumarket",
+    "uri_check": "https://uwumarket.us/collections/{account}",
+    "e_code": 200,
+    "e_string": "data-collection-filters",
+    "m_code": 404,
+    "m_string": "Page not found",
+    "cat": "business"
+  },
+  {
+    "name": "vapenews",
+    "uri_check": "https://vapenews.ru/profile/{account}",
+    "e_code": 200,
+    "e_string": "<title inertia>Профиль</title></head>",
+    "m_code": 404,
+    "m_string": "<title>404</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Vero",
+    "uri_check": "https://vero.co/{account}",
+    "e_code": 200,
+    "e_string": "name=\"username",
+    "m_code": 200,
+    "m_string": "<h3>Not Found</h3>",
+    "cat": "art"
+  },
+  {
+    "name": "vibilagare",
+    "uri_check": "https://www.vibilagare.se/users/{account}",
+    "e_code": 200,
+    "e_string": "class=\"user-profile\"",
+    "m_code": 404,
+    "m_string": "Sidan hittades inte |",
+    "cat": "misc"
+  },
+  {
+    "name": "VIEWBUG",
+    "uri_check": "https://www.viewbug.com/member/{account}",
+    "e_code": 200,
+    "e_string": "class=\"top-profile-membership\"",
+    "m_code": 404,
+    "m_string": "id=\"missing-this\"",
+    "cat": "hobby"
+  },
+  {
+    "name": "VIP-blog",
+    "uri_check": "https://{account}.vip-blog.com/",
+    "e_code": 200,
+    "e_string": "blog : ",
+    "m_code": 200,
+    "m_string": "Blog inexistant",
+    "cat": "blog"
+  },
+  {
+    "name": "visnesscard",
+    "uri_check": "https://my.visnesscard.com/Home/GetCard/{account}",
+    "uri_pretty": "https://my.visnesscard.com/{account}",
+    "e_code": 200,
+    "e_string": "end_point",
+    "m_code": 200,
+    "m_string": "card_id\": 0",
+    "cat": "business"
+  },
+  {
+    "name": "Vivino",
+    "uri_check": "https://api.vivino.com/users/{account}",
+    "uri_pretty": "https://www.vivino.com/users/{account}",
+    "e_code": 200,
+    "e_string": "\"id\":",
+    "m_code": 404,
+    "m_string": "\"error\":{\"message\":\"Record not found\"}",
+    "cat": "shopping"
+  },
+  {
+    "name": "Voice123",
+    "uri_check": "https://voice123.com/api/providers/search/{account}",
+    "uri_pretty": "https://voice123.com/{account}",
+    "e_code": 200,
+    "e_string": "user_id",
+    "m_code": 200,
+    "m_string": "[]",
+    "cat": "hobby"
+  },
+  {
+    "name": "Voices.com",
+    "uri_check": "https://www.voices.com/profile/{account}/",
+    "e_code": 200,
+    "e_string": "Last Online</h3>",
+    "m_code": 301,
+    "m_string": "Try going back to the previous page or see below for more options",
+    "cat": "business"
+  },
+  {
+    "name": "VseTop",
+    "uri_check": "https://vsetop.org/user/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"userinfo\"",
+    "m_code": 404,
+    "m_string": "<p>Пользователь с таким именем не найден.</p>",
+    "cat": "tech"
+  },
+  {
+    "name": "W3Schools",
+    "uri_check": "https://pathfinder-api.kai.w3spaces.com/public-profile-api/{account}",
+    "e_code": 200,
+    "e_string": "\"createdAt\":",
+    "m_code": 404,
+    "m_string": "\"message\":\"Profile does not exists or not visible\"",
+    "cat": "tech"
+  },
+  {
+    "name": "warriorforum",
+    "uri_check": "https://www.warriorforum.com/members/{account}.html",
+    "e_code": 200,
+    "e_string": "Last Activity:",
+    "m_code": 400,
+    "m_string": "Oops | Warrior Forum -",
+    "cat": "hobby"
+  },
+  {
+    "name": "Weblate",
+    "uri_check": "https://hosted.weblate.org/user/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"user-page text-center\"",
+    "m_code": 404,
+    "m_string": "<h2>Page Not Found</h2>",
+    "cat": "hobby"
+  },
+  {
+    "name": "weebly",
+    "uri_check": "https://{account}.weebly.com/",
+    "e_code": 200,
+    "e_string": "<div id=\"navigation\">",
+    "m_code": 404,
+    "m_string": "<title>404 - Page Not Found",
+    "cat": "misc"
+  },
+  {
+    "name": "WeTransfer",
+    "uri_check": "https://wepresent.wetransfer.com/artists/{account}",
+    "e_code": 200,
+    "e_string": "name\":\"WePresent | ",
+    "m_code": 404,
+    "m_string": "text-display-4\">404 error",
+    "cat": "art"
+  },
+  {
+    "name": "Wishlistr",
+    "uri_check": "https://www.wishlistr.com/sign-up/?rs=checkUserName&rsargs[]={account}",
+    "uri_pretty": "https://www.wishlistr.com/{account}/",
+    "e_code": 200,
+    "e_string": "+:var res = \"",
+    "m_code": 200,
+    "m_string": "+:var res = parseInt(0);",
+    "cat": "shopping"
+  },
+  {
+    "name": "WordPress.com (Public)",
+    "uri_check": "https://public-api.wordpress.com/rest/v1.1/sites/{account}.wordpress.com",
+    "uri_pretty": "https://{account}.wordpress.com",
+    "e_code": 200,
+    "e_string": "\"ID\":",
+    "m_code": 404,
+    "m_string": "\"error\":\"unknown_blog\"",
+    "cat": "blog"
+  },
+  {
+    "name": "WordPress.org (Forums)",
+    "uri_check": "https://login.wordpress.org/wp-json/wporg/v1/username-available/{account}",
+    "uri_pretty": "https://wordpress.org/support/users/{account}/",
+    "e_code": 200,
+    "e_string": "\"error\":\"That username is already in use.",
+    "m_code": 200,
+    "m_string": "\"available\":true",
+    "cat": "blog"
+  },
+  {
+    "name": "WordPress.org (Profiles)",
+    "uri_check": "https://login.wordpress.org/wp-json/wporg/v1/username-available/{account}",
+    "uri_pretty": "https://profiles.wordpress.org/{account}/",
+    "e_code": 200,
+    "e_string": "\"error\":\"That username is already in use.",
+    "m_code": 200,
+    "m_string": "\"available\":true",
+    "cat": "blog"
+  },
+  {
+    "name": "Xakep.ru",
+    "uri_check": "https://xakep.ru/author/{account}/",
+    "e_code": 200,
+    "e_string": "authorBlock-avatar",
+    "m_code": 404,
+    "m_string": "Страница не найдена",
+    "cat": "tech"
+  },
+  {
+    "name": "Xanga",
+    "uri_check": "https://{account}.xanga.com/",
+    "e_code": 200,
+    "e_string": "class=\"module module-weblog\"",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "blog"
+  },
+  {
+    "name": "Yahoo! JAPAN Auction",
+    "uri_check": "https://auctions.yahoo.co.jp/follow/list/{account}",
+    "e_code": 200,
+    "e_string": "出品者",
+    "m_code": 500,
+    "m_string": "Yahoo! JAPAN IDが無効です。",
+    "cat": "shopping"
+  },
+  {
+    "name": "yapishu",
+    "uri_check": "https://yapishu.net/user/{account}",
+    "e_code": 200,
+    "e_string": "for_profile",
+    "m_code": 404,
+    "m_string": "Not Found (#404)",
+    "cat": "hobby"
+  },
+  {
+    "name": "YesWeHack",
+    "uri_check": "https://api.yeswehack.com/hunters/{account}",
+    "uri_pretty": "https://yeswehack.com/hunters/{account}",
+    "e_code": 200,
+    "e_string": "\"username\":",
+    "m_code": 404,
+    "m_string": "\"code\":404",
+    "cat": "tech"
+  },
+  {
+    "name": "youpic",
+    "uri_check": "https://youpic.com/photographer/{account}",
+    "e_code": 200,
+    "e_string": "<meta name=\"og:title\"",
+    "m_code": 404,
+    "m_string": "<title>YouPic — Not Found</title>",
+    "cat": "hobby"
+  },
+  {
+    "name": "Zillow",
+    "uri_check": "https://www.zillow.com/profile/{account}/",
+    "e_code": 200,
+    "e_string": "- Real Estate Agent",
+    "m_code": 302,
+    "m_string": "",
+    "cat": "shopping"
+  },
+  {
+    "name": "Znanija",
+    "uri_check": "https://znanija.com/graphql/ru?operationName=NickAvailability&query=query%20NickAvailability%28%24nick%3AString%21%29%7BnickAvailability%28nick%3A%24nick%29%7BisAvailable%7D%7D&variables=%7B%22nick%22%3A%22{account}%22%7D",
+    "uri_pretty": "https://www.google.com/search?q=site:znanija.com+intext:{account}",
+    "e_code": 200,
+    "e_string": "\"isAvailable\":false",
+    "m_code": 200,
+    "m_string": "\"isAvailable\":true",
+    "cat": "misc"
+  },
+  {
+    "name": "Военное обозрение",
+    "uri_check": "https://topwar.ru/user/{account}/",
+    "e_code": 200,
+    "e_string": "class=\"puser-info\"",
+    "m_code": 404,
+    "m_string": "class=\"error-container\"",
+    "cat": "hobby"
+  }
+]
