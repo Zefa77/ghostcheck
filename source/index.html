@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Check email exposure and find public username matches.">
+  <title>Footprint — OSINT workspace</title>
+  <link rel="stylesheet" href="/orbital-sphere.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+  <script type="module" src="/orbital-sphere.js"></script>
+</head>
+<body class="lookup-page">
+  <div id="homepage-sparks" class="homepage-sparks" aria-hidden="true"></div>
+  <dialog id="scan-screen" class="scan-status glass" aria-labelledby="scan-title">
+    <p id="scan-title">Checking public sources</p>
+    <p id="scan-identifier" dir="auto"></p>
+    <div class="skeleton" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button id="cancel-search" type="button" class="secondary">Cancel search</button>
+  </dialog>
+  <header class="topbar">
+    <div class="nav shell">
+      <a href="/" class="brand"><span class="terminal-mark" aria-hidden="true">&gt;_</span>Footprint</a>
+      <details class="lookup-tools" id="lookup-tools">
+        <summary>Tools</summary>
+        <nav aria-label="Lookup tools">
+          <a href="#lookup" class="active-tool" id="username-tool">Username</a>
+          <a href="#lookup" id="email-tool">Email</a>
+          <a href="/inbox">Mailbox</a>
+          <a href="#breach-history">Breaches</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main>
+    <div id="orbital-sphere-root" aria-hidden="true"></div>
+    <div id="result-sparks" class="result-sparks" aria-hidden="true"></div>
+    <section class="hero" id="lookup" aria-labelledby="lookup-title">
+      <div class="hero-copy">
+        <h1 id="lookup-title">
+          <span class="sr-only">Search a username.</span>
+          <span class="headline-phrases" aria-hidden="true">
+            <span><span>Search</span> <span>a</span> <span>username.</span></span>
+            <span><span>Find</span> <span>a</span> <span>profile.</span></span>
+            <span><span>Check</span> <span>exposure.</span></span>
+            <span><span>Explore</span> <span>insights.</span></span>
+          </span>
+        </h1>
+        <p class="hero-description">Find public profiles across hundreds of sites as matches come in.</p>
+        <button id="headline-motion" type="button" class="headline-motion" aria-label="Pause headline animation" hidden>Pause</button>
+      </div>
+      <form id="search">
+        <label class="sr-only" for="identifier">Username or identifier</label>
+        <div class="search-box">
+          <div class="search-input">
+            <span class="prompt-symbol" aria-hidden="true">&gt;</span>
+            <input id="identifier" type="text" placeholder="Enter a username" maxlength="254" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="hint" required>
+          </div>
+          <span class="type" id="kind" hidden></span>
+          <button id="submit" type="submit" class="primary">Scan <span aria-hidden="true">→</span></button>
+        </div>
+        <label class="email-consent" id="consent-line" hidden><input type="checkbox" id="consent"> Send this address to Have I Been Pwned to check breach exposure.</label>
+        <p class="hint" id="hint">Also accepts an email, a supported profile URL, or a Discord user ID.</p>
+      </form>
+      <div class="username-search-status" id="username-search-status">
+        <h2 id="username-search-title" role="status" dir="auto"></h2>
+        <button id="cancel-username-wait" type="button" class="secondary">Cancel search</button>
+      </div>
+    </section>
+    <section id="report" class="panel glass" aria-labelledby="report-title" hidden>
+      <header class="panel-head">
+        <div><p id="report-kind" class="caption"></p><h2 id="report-title" tabindex="-1">Report</h2></div>
+        <div class="report-actions">
+          <button id="cancel-username-results" type="button" class="secondary">Cancel search</button>
+          <button id="new-search" type="button" class="secondary" hidden>New search</button>
+          <button id="export" class="secondary" hidden>Export JSON</button>
+          <button id="print-report" class="secondary" hidden>Print / Save PDF</button>
+        </div>
+      </header>
+      <div id="username-results" class="scan-layout" hidden>
+        <aside class="scan-box" aria-labelledby="scan-box-title">
+          <div>
+            <h3 id="scan-box-title">Site checks</h3>
+            <p id="checked-count" class="checked-count"></p>
+            <p id="scan-state" class="scan-state" role="status"></p>
+          </div>
+          <div id="scan-groups" class="scan-groups"></div>
+          <ul class="scan-legend" aria-label="Check status legend">
+            <li><span class="scan-dot" data-status="found" aria-hidden="true"></span> Found</li>
+            <li><span class="scan-dot" data-status="missing" aria-hidden="true"></span> No match</li>
+            <li><span class="scan-dot" data-status="candidate" aria-hidden="true"></span> Possible</li>
+            <li><span class="scan-dot" data-status="unavailable" aria-hidden="true"></span> Inconclusive</li>
+            <li><span class="scan-dot" aria-hidden="true"></span> Waiting</li>
+          </ul>
+        </aside>
+        <div class="scan-results">
+          <div class="scan-result-head">
+            <h3 id="profile-count">Confirmed profiles</h3>
+            <label id="profile-sort-label" for="profile-sort" hidden>Order
+              <select id="profile-sort">
+                <option value="arrival">Arrival</option>
+                <option value="platform">Platform A–Z</option>
+              </select>
+            </label>
+          </div>
+          <p id="profile-empty" class="profile-empty">Waiting for confirmed profiles…</p>
+          <div id="profile-cards" class="profile-cards"></div>
+          <details id="possible-profiles" class="possible-profiles" hidden>
+            <summary id="possible-count">Possible matches</summary>
+            <div id="possible-cards" class="profile-cards"></div>
+          </details>
+        </div>
+      </div>
+      <div class="report-body">
+        <div class="report-aside">
+          <h3>Coverage</h3>
+          <p id="summary" class="summary" role="status"></p>
+          <p class="report-message report-empty">Review the source checks or try another identifier.</p>
+          <p class="report-message report-error">Change the identifier or run the search again.</p>
+        </div>
+        <div>
+          <div class="skeleton report-loading" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div id="results"></div>
+        </div>
+      </div>
+    </section>
+    <template id="profile-card-template">
+      <article class="profile-card">
+        <div class="card-banner">
+          <img class="card-banner-img" alt="" referrerpolicy="no-referrer" hidden>
+          <div class="card-platform-line">
+            <p class="card-platform"></p>
+            <p class="card-category" hidden></p>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-identity">
+            <span class="card-avatar-slot" aria-hidden="true">
+              <span class="card-avatar-initials"></span>
+              <img class="card-avatar" alt="" referrerpolicy="no-referrer" hidden>
+            </span>
+            <div><h4 class="card-name" dir="auto"></h4><p class="card-handle" dir="auto" hidden></p></div>
+          </div>
+        </div>
+        <div class="card-metrics">
+          <dl class="card-stats" hidden></dl>
+          <p class="card-no-stats">No public counts found</p>
+          <dl class="card-age" hidden><dt>Account age</dt><dd></dd></dl>
+        </div>
+        <div class="card-footer">
+          <a class="card-open" target="_blank" rel="noreferrer" hidden>Open profile <span aria-hidden="true">↗</span></a>
+          <details class="card-details">
+            <summary>Details</summary>
+            <dl class="card-account-details"></dl>
+            <p class="card-evidence"></p>
+            <a class="card-source" target="_blank" rel="noreferrer" hidden>Source evidence ↗</a>
+            <a class="card-enrichment-source" target="_blank" rel="noreferrer" hidden>Profile details source ↗</a>
+          </details>
+        </div>
+      </article>
+    </template>
+    <section class="sources lookup-guide" id="breach-history" aria-labelledby="breach-heading">
+      <h2 id="breach-heading">Website breach history</h2>
+      <p>See public breach reports for a website. This lookup cannot tell you whether a specific account was affected.</p>
+      <form id="breach-form" class="breach-form">
+        <label for="breach-domain">Website domain</label>
+        <div><input id="breach-domain" required maxlength="253" placeholder="example.com" spellcheck="false" autocapitalize="off"><button class="secondary" type="submit">Check website</button></div>
+      </form>
+      <p id="breach-status" role="status"></p>
+      <div id="breach-results"></div>
+    </section>
+    <section class="sources lookup-guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">Reading a report</h2>
+      <p>Matching usernames can belong to different people. Open Details to see the source evidence for each result.</p>
+      <p>Profile checks use public APIs and pages, including rules adapted from <a href="https://github.com/WebBreacher/WhatsMyName" target="_blank" rel="noreferrer">WhatsMyName</a>.</p>
+      <button id="demo" type="button" class="secondary">View sample report</button>
+    </section>
+  </main>
+  <footer><span>Footprint</span><span>Public source lookup</span></footer>
+</body>
+</html>
