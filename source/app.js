@@ -789,7 +789,7 @@ form.addEventListener('submit', async event => {
       summary.textContent = {
         found: 'Public profile matched. A matching handle does not establish account ownership.',
         missing: 'The platform did not return a public profile for this handle.',
-        unavailable: 'Footprint could not verify this profile. Open it on the platform to check.',
+        unavailable: 'Ghostcheck could not verify this profile. Open it on the platform to check.',
       }[item.status];
       if (item.status === 'missing') reportState = 'empty';
       if (item.status === 'unavailable') reportState = 'error';
@@ -895,7 +895,7 @@ exportButton.addEventListener('click', () => {
   const url = URL.createObjectURL(new Blob([JSON.stringify(currentReport, null, 2)], { type: 'application/json' }));
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'footprint-report.json';
+  link.download = 'ghostcheck-report.json';
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });

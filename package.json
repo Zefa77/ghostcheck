@@ -1,5 +1,5 @@
 {
-  "name": "footprint-local",
+  "name": "ghostcheck",
   "private": true,
   "type": "module",
   "scripts": {

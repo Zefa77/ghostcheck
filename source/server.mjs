@@ -7,7 +7,7 @@ import { checkPublicPage, emailRegistrationChecks, githubCommitConnections, gith
 
 const origin = 'http://127.0.0.1:4177';
 const hibp = 'https://haveibeenpwned.com';
-const headers = { Accept: 'application/json', 'User-Agent': 'Footprint-Local/1.0' };
+const headers = { Accept: 'application/json', 'User-Agent': 'Ghostcheck-Local/1.0' };
 const accountName = /^[a-z\d][a-z\d_.-]{0,62}$/i;
 const discordId = /^\d{17,20}$/;
 
@@ -406,5 +406,5 @@ export function createApp(streamOptions = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  createApp().listen(4177, '127.0.0.1', () => console.log(`Footprint is ready at ${origin}`));
+  createApp().listen(4177, '127.0.0.1', () => console.log(`Ghostcheck is ready at ${origin}`));
 }
