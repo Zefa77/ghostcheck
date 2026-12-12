@@ -19,7 +19,7 @@ Scan **550+ public sites**, emails, profile links, Discord IDs, local mailbox ex
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
-    <img src="assets/ghostcheck-hero.png" alt="Ghostcheck orbital landing UI for local username, email, profile URL, and Discord ID checks" width="100%" />
+    <img src="assets/ghostcheck-demo.gif" alt="Live demo of Ghostcheck: clicking the search bar, typing a username, clicking Scan, and streaming 550+ site checks in real time" width="840" />
   </a>
 </p>
 
