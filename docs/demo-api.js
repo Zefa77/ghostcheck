@@ -84,8 +84,8 @@
             ...(item.url ? { url: item.url(value), sourceUrl: item.url(value) } : {}),
             ...(status === 'found' ? {
               profile: {
-                name: value,
-                handle: '@' + value,
+                name: value.replace(/^@+/, ''),
+                handle: value.replace(/^@+/, ''),
                 ...(item.joined ? { createdAt: item.joined } : {}),
                 ...(item.stats ? { stats: Object.entries(item.stats).map(([label, val]) => ({ label, value: val })) } : {}),
               },

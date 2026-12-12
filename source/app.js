@@ -380,11 +380,12 @@ function createProfileCard(item, checkId, username, groupId) {
     evidenceLink.hidden = false;
   }
   const update = profile => {
+    const cleanHandle = String(profile.handle || username).replace(/^@+/, '');
     const name = find('.card-name');
-    name.textContent = profile.name || '@' + (profile.handle || username);
+    name.textContent = profile.name || '@' + cleanHandle;
     name.title = name.textContent;
     const handle = find('.card-handle');
-    handle.textContent = '@' + (profile.handle || username);
+    handle.textContent = '@' + cleanHandle;
     handle.title = handle.textContent;
     handle.hidden = !profile.name;
     const age = find('.card-age');

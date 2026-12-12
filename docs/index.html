@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Check email exposure and find public username matches.">
-  <title>Ghostcheck â€” Local OSINT workspace</title>
+  <title>Ghostcheck — Local OSINT workspace</title>
   <link rel="stylesheet" href="./orbital-sphere.css">
   <link rel="stylesheet" href="./style.css">
-  <script src="./demo-api.js"></script>`n  <script type="module" src="./app.js"></script>
+  <script src="./demo-api.js"></script>
+  <script type="module" src="./app.js"></script>
   <script type="module" src="./orbital-sphere.js"></script>
 </head>
 <body class="lookup-page">
@@ -18,6 +19,13 @@
     <div class="skeleton" aria-hidden="true"><i></i><i></i><i></i></div>
     <button id="cancel-search" type="button" class="secondary">Cancel search</button>
   </dialog>
+  <div class="preview-banner" role="note">
+    <div class="preview-banner-inner shell">
+      <span class="preview-pill">SIMULATED PREVIEW</span>
+      <span><strong>Browser Preview Mode (Simulated Data)</strong> — Run locally for live 550-site scans.</span>
+      <a href="https://github.com/Zefa77/ghostcheck#readme" target="_blank" rel="noreferrer" class="preview-banner-link">Run locally ↗</a>
+    </div>
+  </div>
   <header class="topbar">
     <div class="nav shell">
       <a href="./" class="brand"><span class="terminal-mark" aria-hidden="true">&gt;_</span>Ghostcheck</a>
@@ -57,7 +65,7 @@
             <input id="identifier" type="text" placeholder="Enter a username" maxlength="254" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="hint" required>
           </div>
           <span class="type" id="kind" hidden></span>
-          <button id="submit" type="submit" class="primary">Scan <span aria-hidden="true">â†’</span></button>
+          <button id="submit" type="submit" class="primary">Scan <span aria-hidden="true">→</span></button>
         </div>
         <label class="email-consent" id="consent-line" hidden><input type="checkbox" id="consent"> Send this address to Have I Been Pwned to check breach exposure.</label>
         <p class="hint" id="hint">Interactive browser preview (simulated results). Clone &amp; run <code>node source/server.mjs</code> locally for live cross-site lookups.</p>
@@ -99,11 +107,11 @@
             <label id="profile-sort-label" for="profile-sort" hidden>Order
               <select id="profile-sort">
                 <option value="arrival">Arrival</option>
-                <option value="platform">Platform Aâ€“Z</option>
+                <option value="platform">Platform A–Z</option>
               </select>
             </label>
           </div>
-          <p id="profile-empty" class="profile-empty">Waiting for confirmed profilesâ€¦</p>
+          <p id="profile-empty" class="profile-empty">Waiting for confirmed profiles…</p>
           <div id="profile-cards" class="profile-cards"></div>
           <details id="possible-profiles" class="possible-profiles" hidden>
             <summary id="possible-count">Possible matches</summary>
@@ -148,13 +156,13 @@
           <dl class="card-age" hidden><dt>Account age</dt><dd></dd></dl>
         </div>
         <div class="card-footer">
-          <a class="card-open" target="_blank" rel="noreferrer" hidden>Open profile <span aria-hidden="true">â†—</span></a>
+          <a class="card-open" target="_blank" rel="noreferrer" hidden>Open profile <span aria-hidden="true">↗</span></a>
           <details class="card-details">
             <summary>Details</summary>
             <dl class="card-account-details"></dl>
             <p class="card-evidence"></p>
-            <a class="card-source" target="_blank" rel="noreferrer" hidden>Source evidence â†—</a>
-            <a class="card-enrichment-source" target="_blank" rel="noreferrer" hidden>Profile details source â†—</a>
+            <a class="card-source" target="_blank" rel="noreferrer" hidden>Source evidence ↗</a>
+            <a class="card-enrichment-source" target="_blank" rel="noreferrer" hidden>Profile details source ↗</a>
           </details>
         </div>
       </article>
