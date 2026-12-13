@@ -6,7 +6,8 @@ const root = new URL('./', import.meta.url);
 const licenses = [
   ['ThreeUI orbital renderer', 'components/ui/orbital-sphere-utils/LICENSE'],
   ['tailwind-merge', 'node_modules/tailwind-merge/LICENSE.md'],
-  ...['react', 'react-dom', 'scheduler', 'three', 'clsx', 'tailwindcss'].map(name => [name, 'node_modules/' + name + '/LICENSE']),
+  ['clsx', 'node_modules/clsx/license'],
+  ...['react', 'react-dom', 'scheduler', 'three', 'tailwindcss'].map(name => [name, 'node_modules/' + name + '/LICENSE']),
 ];
 const notices = await Promise.all(licenses.map(async ([name, path]) =>
   name + '\n' + (await readFile(new URL(path, root), 'utf8')).trim(),
