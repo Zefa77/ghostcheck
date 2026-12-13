@@ -285,6 +285,7 @@ const assets = new Map([
   ['/inbox', ['inbox.html', 'text/html']],
   ['/inbox.mjs', ['inbox.mjs', 'text/javascript']],
   ['/inbox-page.mjs', ['inbox-page.mjs', 'text/javascript']],
+  ['/ghostcheck-logo.png', ['ghostcheck-logo.png', 'image/png']],
 ]);
 
 function json(response, status, data) {
@@ -309,7 +310,8 @@ export function createApp(streamOptions = {}) {
         if (path === '/inbox') {
           response.setHeader('Content-Security-Policy', "default-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; connect-src 'none'");
         }
-        response.writeHead(200, { 'Content-Type': `${type}; charset=utf-8` });
+        const contentType = type.startsWith('image/') ? type : `${type}; charset=utf-8`;
+        response.writeHead(200, { 'Content-Type': contentType });
         return response.end(contents);
       }
       const key = process.env.HIBP_API_KEY?.trim();

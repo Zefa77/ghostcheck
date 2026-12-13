@@ -5,6 +5,7 @@ const read = name => readFile(new URL(name, source), 'utf8');
 const [html, js, css, local, connectionSource, rules, extendedRules, profileSource] = await Promise.all(
   ['index.html', 'app.js', 'style.css', 'server.mjs', 'connections.mjs', 'username-rules.json', 'extended-username-rules.json', 'profile-data.mjs'].map(read),
 );
+const logoBase64 = (await readFile(new URL('ghostcheck-logo.png', source))).toString('base64');
 const moduleAssets = Object.fromEntries(await Promise.all([
   ['/orbital-sphere.css', 'orbital-sphere.css', 'text/css'],
   ['/orbital-sphere.js', 'orbital-sphere.js', 'text/javascript'],
@@ -29,8 +30,11 @@ const assets = {
   '/app.js': [${JSON.stringify(js)}, 'text/javascript'],
   '/style.css': [${JSON.stringify(css)}, 'text/css'],
 };
+const binaryAssets = {
+  '/ghostcheck-logo.png': [${JSON.stringify(logoBase64)}, 'image/png'],
+};
 const headersFor = type => ({
-  'Content-Type': type + '; charset=utf-8',
+  'Content-Type': type.startsWith('image/') ? type : type + '; charset=utf-8',
   'Cache-Control': 'no-store',
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'no-referrer',
@@ -66,6 +70,11 @@ export default {
       const headers = headersFor(asset[1]);
       if (url.pathname === '/inbox') headers['Content-Security-Policy'] += "; connect-src 'none'; form-action 'none'";
       return new Response(asset[0], { headers });
+    }
+    const binaryAsset = Object.hasOwn(binaryAssets, url.pathname) && binaryAssets[url.pathname];
+    if (request.method === 'GET' && binaryAsset) {
+      const bytes = Uint8Array.from(atob(binaryAsset[0]), char => char.charCodeAt(0));
+      return new Response(bytes, { headers: headersFor(binaryAsset[1]) });
     }
     const key = env?.HIBP_API_KEY?.trim();
     if (request.method === 'GET' && url.pathname === '/api/settings') {
