@@ -4,13 +4,14 @@
 
 # Ghostcheck
 
-**Local-first, privacy-respecting OSINT workspace for auditing your public digital footprint.**
+**Local-first personal privacy self-audit tool for checking your own public digital footprint.**
 
-Scan **550+ public sites**, emails, profile links, Discord IDs, local mailbox exports, and breach catalogs directly from your own computer — **zero accounts, zero tracking, zero databases.**
+Audit what is publicly visible for your own usernames, email addresses, profile links, local mailbox exports, and breach catalogs directly from your own computer — **zero accounts, zero tracking, zero databases.**
 
+[![CI](https://github.com/Zefa77/ghostcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/Zefa77/ghostcheck/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f5f0e6.svg)](LICENSE)
 [![Live Preview](https://img.shields.io/badge/Live%20Preview-zefa77.github.io%2Fghostcheck-f5f0e6.svg)](https://zefa77.github.io/ghostcheck/)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg)](#try-it-in-10-seconds)
-[![Tests](https://img.shields.io/badge/Tests-31%20Passing-22c55e.svg)](#development--tests)
 [![100% Local](https://img.shields.io/badge/Storage-Zero%20History%20%2F%20No%20DB-111827.svg)](#privacy--ethics)
 
 **[Live Browser Preview](https://zefa77.github.io/ghostcheck/)** · [Quickstart](#try-it-in-10-seconds) · [What You Can Check](#what-you-can-check) · [Privacy & Ethics](#privacy--ethics) · [Development & Tests](#development--tests)
@@ -45,7 +46,7 @@ Then open **http://127.0.0.1:4177** in your browser.
 
 ## Why Ghostcheck?
 
-Many "people search" and OSINT websites quietly log every query you run, harvest personal data, or lock basic results behind sketchy paywalls. **Ghostcheck** runs locally on `127.0.0.1` so you can audit what is publicly visible for a handle or email — with real-time streaming site checks, direct links to public sources, and zero third-party tracking.
+When you want to clean up old accounts or check what personal info is exposed online, most online lookup sites quietly log every query you run, harvest personal data, or lock basic results behind paywalls. **Ghostcheck** runs locally on `127.0.0.1` so you can self-audit your own handles, emails, and mailbox exports for defensive privacy cleanup — with real-time streaming checks, direct links to public sources, and zero third-party tracking.
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
@@ -94,8 +95,8 @@ Ghostcheck works out of the box with zero API keys. If you want extra detail dur
 The local app runs on Node.js 22+ alone with zero runtime dependencies.
 
 ```bash
-# Run all 31 automated tests (Node built-in test runner)
-node --test source/lookup.test.mjs source/investigation.test.mjs
+# Run automated tests (Node built-in test runner)
+npm test
 
 # Rebuild the Three.js orbital background + bundle after UI edits
 npm ci
@@ -109,3 +110,9 @@ npm run build
 
 - `source/username-rules.json` and `source/extended-username-rules.json` adapt public profile checks from [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) by Micah Hoffman and contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - The Three.js orbital background adapts the [ThreeUI](https://github.com/MengTo/threeui) orbital sphere renderer (MIT license included in `components/ui/orbital-sphere-utils/LICENSE`).
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
