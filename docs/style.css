@@ -422,15 +422,42 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: va
 .lookup-tools nav a {
   display: flex;
   align-items: center;
+  gap: var(--s-2);
   min-height: 44px;
   padding-inline: var(--s-3);
   border-radius: var(--r-control);
-  color: var(--muted);
+  font-family: var(--display);
+  font-weight: 650;
+  letter-spacing: -.03em;
+  background-image: linear-gradient(105deg, #cfc9dd 0%, #7d9ff5 28%, #eeb463 55%, #b5c6f5 80%, #cfc9dd 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  opacity: .72;
+  transition: opacity var(--micro) var(--ease-out), transform var(--micro) var(--ease-out), filter var(--micro) var(--ease-out);
 }
-.lookup-tools nav a:hover, .lookup-tools nav .active-tool { color: var(--accent); background: var(--hover); }
-.lookup-tools nav .active-tool { text-decoration: underline; text-underline-offset: .3em; }
+.lookup-tools nav a:hover, .lookup-tools nav .active-tool {
+  opacity: 1;
+  background-image: linear-gradient(105deg, #6f98ff 0%, #a5c0ff 22%, #ffbf60 50%, #e99532 75%, #6f98ff 100%);
+  filter: drop-shadow(0 0 12px rgb(233 149 50 / .34));
+  text-decoration: none;
+}
+.lookup-tools nav .active-tool::after {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #86abff, #ffbf60);
+  box-shadow: 0 0 10px rgb(255 191 96 / .75);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lookup-tools nav a { animation: headline-flow 5.2s linear infinite; }
+  .lookup-tools nav a:hover, .lookup-tools nav .active-tool { animation: headline-flow 3.4s linear infinite; }
+}
 @media screen and (min-width: 1100px) {
-  .lookup-page { --tool-width: 8rem; --tool-gutter: calc(var(--tool-width) + var(--s-6)); }
+  .lookup-page { --tool-width: 9rem; --tool-gutter: calc(var(--tool-width) + var(--s-6)); }
   .lookup-tools {
     --tool-lift: min(calc(var(--s-6) + var(--s-7)), 20dvh);
     position: fixed;
@@ -449,11 +476,11 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: va
     border: 0;
     background: transparent;
     box-shadow: none;
-    font-size: 1.125rem;
+    font-size: 1.25rem;
   }
   .lookup-tools nav a { justify-content: flex-end; }
+  .lookup-tools nav a:hover { transform: translateX(-3px); }
   .lookup-tools nav a:focus-visible { outline-offset: -2px; }
-  .lookup-tools nav a:hover, .lookup-tools nav .active-tool { background: transparent; }
   .lookup-page :is(.panel, .sources, footer) { width: min(calc(100% - 2 * var(--tool-gutter)), var(--width)); }
 }
 
