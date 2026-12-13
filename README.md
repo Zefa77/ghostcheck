@@ -21,7 +21,7 @@ Scan **550+ public sites**, emails, profile links, Discord IDs, local mailbox ex
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
-    <img src="assets/ghostcheck-demo.gif" alt="Live demo of Ghostcheck: clicking the search bar, typing a username, clicking Scan, and streaming 550+ site checks in real time" width="840" />
+    <img src="assets/ghostcheck-demo-40fps.gif" alt="Live demo of Ghostcheck: clicking the search bar, typing a username, clicking Scan, and streaming 550+ site checks in real time" width="840" />
   </a>
 </p>
 
@@ -49,7 +49,7 @@ Many "people search" and OSINT websites quietly log every query you run, harvest
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
-    <img src="assets/ghostcheck-scan.png" alt="Ghostcheck live streaming username scan showing 550 site checks and confirmed profile cards" width="100%" />
+    <img src="assets/ghostcheck-scan-v2.png" alt="Ghostcheck live streaming username scan showing 550 site checks and confirmed profile cards" width="100%" />
   </a>
 </p>
 
