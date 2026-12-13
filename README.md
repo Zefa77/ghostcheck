@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/ghostcheck-logo.png" alt="Ghostcheck" width="84" />
+
 # Ghostcheck
 
 **Local-first, privacy-respecting OSINT workspace for auditing your public digital footprint.**
