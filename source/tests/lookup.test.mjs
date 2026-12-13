@@ -2,10 +2,10 @@ import { request as httpRequest } from 'node:http';
 import { Readable } from 'node:stream';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkEmail, checkUsername } from './server.mjs';
-import * as server from './server.mjs';
-import { checkPublicPages, githubCommitConnections, githubConnections, githubEmailConnections, gravatarConnections, socialProfile } from './connections.mjs';
-import * as connections from './connections.mjs';
+import { checkEmail, checkUsername } from '../server/server.mjs';
+import * as server from '../server/server.mjs';
+import { checkPublicPages, githubCommitConnections, githubConnections, githubEmailConnections, gravatarConnections, socialProfile } from '../engine/connections.mjs';
+import * as connections from '../engine/connections.mjs';
 
 const json = (value, status = 200) => Response.json(value, { status });
 
@@ -361,7 +361,7 @@ test('username stream counts a source timeout as unavailable and closes the batc
 });
 
 test('live scan retries only unresolved checks and counts each source once', async () => {
-  const { scanUsername } = await import('./username-scan.mjs');
+  const { scanUsername } = await import('../engine/username-scan.mjs');
   const confirmed = { checkId: 'fast', result: { source: 'Fast', status: 'found' } };
   const completed = [];
   const requests = [];
@@ -393,7 +393,7 @@ test('live scan retries only unresolved checks and counts each source once', asy
 });
 
 test('canceling a live scan discards outcomes buffered by the previous search', async () => {
-  const { scanUsername } = await import('./username-scan.mjs');
+  const { scanUsername } = await import('../engine/username-scan.mjs');
   const controller = new AbortController();
   await scanUsername('kit', { batchSize: 6, checkIds: ['github'] }, {
     signal: controller.signal,

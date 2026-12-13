@@ -3,17 +3,17 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 const source = new URL('./source/', import.meta.url);
 const read = name => readFile(new URL(name, source), 'utf8');
 const [html, js, css, local, connectionSource, rules, extendedRules, profileSource] = await Promise.all(
-  ['index.html', 'app.js', 'style.css', 'server.mjs', 'connections.mjs', 'username-rules.json', 'extended-username-rules.json', 'profile-data.mjs'].map(read),
+  ['ui/index.html', 'ui/app.js', 'ui/style.css', 'server/server.mjs', 'engine/connections.mjs', 'engine/username-rules.json', 'engine/extended-username-rules.json', 'engine/profile-data.mjs'].map(read),
 );
-const logoBase64 = (await readFile(new URL('ghostcheck-logo.png', source))).toString('base64');
+const logoBase64 = (await readFile(new URL('ui/ghostcheck-logo.png', source))).toString('base64');
 const moduleAssets = Object.fromEntries(await Promise.all([
-  ['/orbital-sphere.css', 'orbital-sphere.css', 'text/css'],
-  ['/orbital-sphere.js', 'orbital-sphere.js', 'text/javascript'],
-  ['/investigation.mjs', 'investigation.mjs', 'text/javascript'],
-  ['/username-scan.mjs', 'username-scan.mjs', 'text/javascript'],
-  ['/inbox', 'inbox.html', 'text/html'],
-  ['/inbox.mjs', 'inbox.mjs', 'text/javascript'],
-  ['/inbox-page.mjs', 'inbox-page.mjs', 'text/javascript'],
+  ['/orbital-sphere.css', 'ui/orbital-sphere.css', 'text/css'],
+  ['/orbital-sphere.js', 'ui/orbital-sphere.js', 'text/javascript'],
+  ['/investigation.mjs', 'engine/investigation.mjs', 'text/javascript'],
+  ['/username-scan.mjs', 'engine/username-scan.mjs', 'text/javascript'],
+  ['/inbox', 'ui/inbox.html', 'text/html'],
+  ['/inbox.mjs', 'engine/inbox.mjs', 'text/javascript'],
+  ['/inbox-page.mjs', 'ui/inbox-page.mjs', 'text/javascript'],
 ].map(async ([path, file, type]) => [path, [await read(file), type]])));
 const checks = local.slice(local.indexOf('const hibp'), local.indexOf('async function checkDomain')).replaceAll(/export (?=(?:async )?function)/g, '');
 const connections = connectionSource.replace(/^import[^\n]*\n/gm, '').replaceAll(/export (?=(?:async )?function|const)/g, '');

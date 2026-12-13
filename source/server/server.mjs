@@ -1,9 +1,9 @@
-import { normalizeProfile, profileImagePolicy } from './profile-data.mjs';
+import { normalizeProfile, profileImagePolicy } from '../engine/profile-data.mjs';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { resolveMx } from 'node:dns/promises';
 import { pathToFileURL } from 'node:url';
-import { checkPublicPage, emailRegistrationChecks, githubCommitConnections, githubConnections, githubEmailConnections, gravatarConnections, publicEmailEvidence, scanUsernameBatch, socialProfile, usernamePageChecks, usernamePageSources, usernameReport, usernameScanInfo, usernameBatchSize, usernameProfileDetails } from './connections.mjs';
+import { checkPublicPage, emailRegistrationChecks, githubCommitConnections, githubConnections, githubEmailConnections, gravatarConnections, publicEmailEvidence, scanUsernameBatch, socialProfile, usernamePageChecks, usernamePageSources, usernameReport, usernameScanInfo, usernameBatchSize, usernameProfileDetails } from '../engine/connections.mjs';
 
 const origin = 'http://127.0.0.1:4177';
 const hibp = 'https://haveibeenpwned.com';
@@ -275,17 +275,17 @@ async function checkDomain(domain) {
 }
 
 const assets = new Map([
-  ['/', ['index.html', 'text/html']],
-  ['/app.js', ['app.js', 'text/javascript']],
-  ['/style.css', ['style.css', 'text/css']],
-  ['/orbital-sphere.css', ['orbital-sphere.css', 'text/css']],
-  ['/orbital-sphere.js', ['orbital-sphere.js', 'text/javascript']],
-  ['/investigation.mjs', ['investigation.mjs', 'text/javascript']],
-  ['/username-scan.mjs', ['username-scan.mjs', 'text/javascript']],
-  ['/inbox', ['inbox.html', 'text/html']],
-  ['/inbox.mjs', ['inbox.mjs', 'text/javascript']],
-  ['/inbox-page.mjs', ['inbox-page.mjs', 'text/javascript']],
-  ['/ghostcheck-logo.png', ['ghostcheck-logo.png', 'image/png']],
+  ['/', ['../ui/index.html', 'text/html']],
+  ['/app.js', ['../ui/app.js', 'text/javascript']],
+  ['/style.css', ['../ui/style.css', 'text/css']],
+  ['/orbital-sphere.css', ['../ui/orbital-sphere.css', 'text/css']],
+  ['/orbital-sphere.js', ['../ui/orbital-sphere.js', 'text/javascript']],
+  ['/investigation.mjs', ['../engine/investigation.mjs', 'text/javascript']],
+  ['/username-scan.mjs', ['../engine/username-scan.mjs', 'text/javascript']],
+  ['/inbox', ['../ui/inbox.html', 'text/html']],
+  ['/inbox.mjs', ['../engine/inbox.mjs', 'text/javascript']],
+  ['/inbox-page.mjs', ['../ui/inbox-page.mjs', 'text/javascript']],
+  ['/ghostcheck-logo.png', ['../ui/ghostcheck-logo.png', 'image/png']],
 ]);
 
 function json(response, status, data) {

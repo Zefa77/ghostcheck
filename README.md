@@ -36,11 +36,11 @@ Audit what is publicly visible for your own usernames, email addresses, profile 
 ```bash
 git clone https://github.com/Zefa77/ghostcheck.git
 cd ghostcheck
-node source/server.mjs
+node source/server/server.mjs
 ```
 
 Then open **http://127.0.0.1:4177** in your browser.  
-*(Windows users can also double-click `source/Start-Ghostcheck.cmd`.)*
+*(Windows users can also double-click `source/server/Start-Ghostcheck.cmd`.)*
 
 ---
 
@@ -73,7 +73,7 @@ Drop any of these straight into the search bar (or switch tools on the right):
 
 ## Optional Environment Variables
 
-Ghostcheck works out of the box with zero API keys. If you want extra detail during local runs, you can optionally set these in your terminal before starting `node source/server.mjs`:
+Ghostcheck works out of the box with zero API keys. If you want extra detail during local runs, you can optionally set these in your terminal before starting `node source/server/server.mjs`:
 
 | Variable | Optional Purpose |
 | :--- | :--- |
@@ -87,6 +87,22 @@ Ghostcheck works out of the box with zero API keys. If you want extra detail dur
 - **Local-only server:** Listens on `127.0.0.1:4177` only. No search history, no database, no accounts, and no analytics.
 - **Evidence-first, never assumes ownership:** Every result links straight back to its public source — a matching username is a lead, not proof that two accounts belong to the same person.
 - **Built for legitimate self-audits and security research** using publicly accessible endpoints only.
+
+---
+
+## Project Structure
+
+```text
+ghostcheck/
+├── source/
+│   ├── server/           # Zero-dependency local HTTP server (127.0.0.1:4177) & launcher
+│   ├── engine/           # Username scanner, email/profile checks, mailbox parser, & rules
+│   ├── ui/               # Frontend HTML/CSS/JS and Three.js orbital background bundle
+│   └── tests/            # 31 automated tests (Node built-in test runner)
+├── components/           # React + Three.js orbital sphere component source
+├── styles/               # Tailwind CSS entry stylesheet
+└── docs/                 # Static browser preview for GitHub Pages
+```
 
 ---
 
@@ -108,7 +124,7 @@ npm run build
 
 ## Attribution
 
-- `source/username-rules.json` and `source/extended-username-rules.json` adapt public profile checks from [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) by Micah Hoffman and contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `source/engine/username-rules.json` and `source/engine/extended-username-rules.json` adapt public profile checks from [WhatsMyName](https://github.com/WebBreacher/WhatsMyName) by Micah Hoffman and contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - The Three.js orbital background adapts the [ThreeUI](https://github.com/MengTo/threeui) orbital sphere renderer (MIT license included in `components/ui/orbital-sphere-utils/LICENSE`).
 
 ---

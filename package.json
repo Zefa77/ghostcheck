@@ -3,10 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node source/server.mjs",
-    "test": "node --test source/lookup.test.mjs source/investigation.test.mjs",
+    "start": "node source/server/server.mjs",
+    "test": "node --test source/tests/lookup.test.mjs source/tests/investigation.test.mjs",
     "typecheck": "tsc --noEmit",
-    "build:ui": "npm run typecheck && node build-ui.mjs && tailwindcss -i styles/globals.css -o source/orbital-sphere.css --minify",
+    "build:ui": "npm run typecheck && node build-ui.mjs && tailwindcss -i styles/globals.css -o source/ui/orbital-sphere.css --minify",
     "build": "npm run build:ui && node build.mjs"
   },
   "dependencies": {

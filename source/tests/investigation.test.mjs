@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import * as investigation from './investigation.mjs';
+import * as investigation from '../engine/investigation.mjs';
 
 test('an email investigation distinguishes direct evidence, profile links, signup signals and breaches', () => {
   const link = { title: 'GitHub · @example', source: 'GitHub', detail: 'Exact public email', url: 'https://github.com/example', evidence: 'https://github.com/example', pivot: 'example' };
