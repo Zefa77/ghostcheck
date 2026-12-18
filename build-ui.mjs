@@ -16,7 +16,7 @@ const notices = await Promise.all(licenses.map(async ([name, path]) =>
 await build({
   absWorkingDir: fileURLToPath(root),
   entryPoints: ['source/ui/orbital-sphere-entry.tsx'],
-  outfile: 'source/ui/orbital-sphere.js',
+  outfile: 'docs/orbital-sphere.js',
   bundle: true,
   format: 'esm',
   target: 'es2022',

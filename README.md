@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ghostcheck-logo.png" alt="Ghostcheck" width="84" />
+<img src="docs/ghostcheck-logo.png" alt="Ghostcheck" width="84" />
 
 # Ghostcheck
 

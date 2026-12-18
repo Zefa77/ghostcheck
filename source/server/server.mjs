@@ -279,13 +279,13 @@ const assets = new Map([
   ['/app.js', ['../ui/app.js', 'text/javascript']],
   ['/style.css', ['../ui/style.css', 'text/css']],
   ['/orbital-sphere.css', ['../ui/orbital-sphere.css', 'text/css']],
-  ['/orbital-sphere.js', ['../ui/orbital-sphere.js', 'text/javascript']],
+  ['/orbital-sphere.js', ['../../docs/orbital-sphere.js', 'text/javascript']],
   ['/investigation.mjs', ['../engine/investigation.mjs', 'text/javascript']],
   ['/username-scan.mjs', ['../engine/username-scan.mjs', 'text/javascript']],
   ['/inbox', ['../ui/inbox.html', 'text/html']],
   ['/inbox.mjs', ['../engine/inbox.mjs', 'text/javascript']],
   ['/inbox-page.mjs', ['../ui/inbox-page.mjs', 'text/javascript']],
-  ['/ghostcheck-logo.png', ['../ui/ghostcheck-logo.png', 'image/png']],
+  ['/ghostcheck-logo.png', ['../../docs/ghostcheck-logo.png', 'image/png']],
 ]);
 
 function json(response, status, data) {

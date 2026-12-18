@@ -5,10 +5,10 @@ const read = name => readFile(new URL(name, source), 'utf8');
 const [html, js, css, local, connectionSource, rules, extendedRules, profileSource] = await Promise.all(
   ['ui/index.html', 'ui/app.js', 'ui/style.css', 'server/server.mjs', 'engine/connections.mjs', 'engine/username-rules.json', 'engine/extended-username-rules.json', 'engine/profile-data.mjs'].map(read),
 );
-const logoBase64 = (await readFile(new URL('ui/ghostcheck-logo.png', source))).toString('base64');
+const logoBase64 = (await readFile(new URL('../docs/ghostcheck-logo.png', source))).toString('base64');
 const moduleAssets = Object.fromEntries(await Promise.all([
   ['/orbital-sphere.css', 'ui/orbital-sphere.css', 'text/css'],
-  ['/orbital-sphere.js', 'ui/orbital-sphere.js', 'text/javascript'],
+  ['/orbital-sphere.js', '../docs/orbital-sphere.js', 'text/javascript'],
   ['/investigation.mjs', 'engine/investigation.mjs', 'text/javascript'],
   ['/username-scan.mjs', 'engine/username-scan.mjs', 'text/javascript'],
   ['/inbox', 'ui/inbox.html', 'text/html'],
